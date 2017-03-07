@@ -2,7 +2,7 @@ _“The systematic process of checking to see whether a product or service being
 
 _developed is meeting specified requirements”._
 
-##Purpose
+###Purpose
 
 The main goal in our QA department will be to make sure that our game meets certain
 
