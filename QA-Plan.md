@@ -106,4 +106,4 @@ release we will stablish a QA period to make sure our goals are accomplished.
 
 ###Flow chart
 
- 
+ ![](http://imgur.com/LpZsKLw)
