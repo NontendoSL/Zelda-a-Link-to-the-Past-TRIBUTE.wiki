@@ -24,19 +24,19 @@ communication. Ex: Bug, sprite, NPC, rattata, charmeleon, dragonite (bug categor
    
 
 
-- ###Rattata: Bug that doesn’t affect gameplay at all and is difficult for the player to detect
+- **Rattata**: Bug that doesn’t affect gameplay at all and is difficult for the player to detect
 
 (trivial). Ex: A certain frame in a NPC animation is inverted.
    
 
 
-- ###Charmeleon: General bug that affects gameplay significatively. It does not produce a
+- **Charmeleon**: General bug that affects gameplay significatively. It does not produce a
 
 crash. Ex: Certain collision tile does not match the sprites correctly.
    
 
 
-- ###Dragonite: Bug that causes the game to crash or prevents the intended gameplay
+- **Dragonite**: Bug that causes the game to crash or prevents the intended gameplay
 
 progression. Ex: Game crash, softlock, etc.
    
