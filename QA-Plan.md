@@ -103,3 +103,7 @@ look for real users that will test the game (with actual gameplay) so we can get
 to be fixed before final release. It will be all about polish and details. Again, several days before
 
 release we will stablish a QA period to make sure our goals are accomplished.
+
+###Flow chart
+
+ 
