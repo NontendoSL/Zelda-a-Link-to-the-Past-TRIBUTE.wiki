@@ -68,4 +68,38 @@ video if necessary.
 
 The fixes of each bug will be implemented in the new build and the testers will check if it has
 
-been successfully corrected. Then the process will start over again.
+been successfully corrected. Then the process will start over again.   
+
+##WORKFLOW
+
+###Pre-Alpha
+
+Our pre-alpha testing will be a lot UI oriented since it needs to be completed before the alpha
+
+version of the game. Also we’ll make sure that every mechanic / feature added so far is as solid
+
+as possible.
+
+###Alpha
+
+Before the alpha release we’ll make sure that every mechanic and feature is correctly
+
+implemented and working as intended, since from now on we’ll focus on polish and details.
+
+For this purpose, we will stablish a QA period several days before the release to make sure our
+
+objectives are fulfilled. It is known that once you enter alpha phase you cannot implement new
+
+functionalities, so we will focus on making sure that everything we need is implemented and it
+
+is solid.
+
+###Beta to Gold
+
+This will be our polish period, so testing won’t be so specific or mechanic oriented. We will
+
+look for real users that will test the game (with actual gameplay) so we can get minor glitches
+
+to be fixed before final release. It will be all about polish and details. Again, several days before
+
+release we will stablish a QA period to make sure our goals are accomplished.
