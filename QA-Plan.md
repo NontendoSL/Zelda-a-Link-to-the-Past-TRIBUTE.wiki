@@ -3,12 +3,14 @@ _“The systematic process of checking to see whether a product or service being
 _developed is meeting specified requirements”._
    
 
+
 ###Purpose
 
 The main goal in our QA department will be to make sure that our game meets certain
 
 standards in order for it to be considered a decent quality game when the gold is released.
    
+
 
 ###Glossary
 
@@ -21,20 +23,24 @@ communication. Ex: Bug, sprite, NPC, rattata, charmeleon, dragonite (bug categor
 ###Bug hierarchy
    
 
+
 - Rattata: Bug that doesn’t affect gameplay at all and is difficult for the player to detect
 
 (trivial). Ex: A certain frame in a NPC animation is inverted.
    
+
 
 - Charmeleon: General bug that affects gameplay significatively. It does not produce a
 
 crash. Ex: Certain collision tile does not match the sprites correctly.
    
 
+
 - Dragonite: Bug that causes the game to crash or prevents the intended gameplay
 
 progression. Ex: Game crash, softlock, etc.
    
+
 
 
 ###Organization
@@ -46,6 +52,7 @@ our pre-stablished QA testing periods before every release. Every one of us will
 under Albert’s guidance.
 
    
+
 
 ###Testing process
 
