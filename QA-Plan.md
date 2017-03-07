@@ -70,7 +70,7 @@ The fixes of each bug will be implemented in the new build and the testers will 
 
 been successfully corrected. Then the process will start over again.   
 
-##WORKFLOW
+##Workflow
 
 ###Pre-Alpha
 
