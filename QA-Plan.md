@@ -2,19 +2,21 @@ _“The systematic process of checking to see whether a product or service being
 
 _developed is meeting specified requirements”._
 
+
 ###Purpose
 
 The main goal in our QA department will be to make sure that our game meets certain
 
 standards in order for it to be considered a decent quality game when the gold is released.
 
-##Glossary
+###Glossary
 
 We will use certain abbreviations or specific vocabulary in order to economize the
 
-communication. Ex: Bug, sprite, NPC, rattata, charmeleon, dragonite (bug categories), etc.ç
+communication. Ex: Bug, sprite, NPC, rattata, charmeleon, dragonite (bug categories), etc.
 
-##Bug hierarchy
+
+###Bug hierarchy
 
 - Rattata: Bug that doesn’t affect gameplay at all and is difficult for the player to detect
 
@@ -28,7 +30,8 @@ crash. Ex: Certain collision tile does not match the sprites correctly.
 
 progression. Ex: Game crash, softlock, etc.
 
-##Organization
+
+###Organization
 
 Our QA manager will be Albert Llopart. We will set our goals and standards so we can manage
 
@@ -36,7 +39,8 @@ our pre-stablished QA testing periods before every release. Every one of us will
 
 under Albert’s guidance.
 
-##Testing process
+
+###Testing process
 
 The basic workflow will consist on testing, finding and reporting new issues. When finding an
 
