@@ -5,57 +5,31 @@
 In the Legend of Zelda world, all characters will maintain the original art from The Legend of Zelda a Link to the past. We will maintain the art, because our game and its narrative is based in the change of world and our objective is that the player feels and sees everything perfectly cohesive and familiar, so we will not change the original The Legend of Zelda art to maintain this effect. That means that the color, the size, the clothing, etc… will be maintained.
 
 ### Link:
-
-
-
-
-
-
-
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link_.png)
 ### Zelda:
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda_.png)
 ### Ganon:
- 
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Ganon.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Ganon_.png)
 ### Link’s uncle:
- 
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link'sUncle.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link'sUncle_.png)
 
 We have only added in the art bible the most important characters from our game, because like we said all the art in all of the characters from this world will be maintained.
-
-
-
-
-
 ## Pokémon World:
 In the Pokémon world the majority of the characters will maintain the original art from Pokémon Emerald because we want the player to feel that he’s in a strange world and he’s the only element that doesn’t fit in the world. That means that the color style and clothing will be exactly the same. The original style is pixel art, with very few details, so the player can’t see facial expressions.
 
 ### Elite 4 members:
-	Sixto			Fátima			Nivea			Dracón
-			
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sixto.png)Sixto![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sixto_.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Fatima.png)Fátima![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Fatima_.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Nivea.png)Nivea![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Nivea_.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dracon.png)Dracón![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dracon_.png)
 ### Pokémon center staff:
-Shop Owner		Nurse Joy
-		
-
-
-
-
-
-
-
+Shop Owner![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ShopOwner.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/NurseJoy.png)Nurse Joy![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/NurseJoy_.png)
 ### Main characters:
-	Bruno			Aura
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Bruno.png)Bruno![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Bruno_.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Aura.png)Aura![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Aura_.png)
 
 The only exception in our decision of maintaining the art is Red. Red is not an original character of Pokémon Emerald but we want him to take the role of final boss of the pokémon world. In our game Red is being controlled by Ganon, so we have decided to recolor him, so the player can realize that he’s not like any other human in the pokemon world and if the player is familiar to the pokémon franchise he’ll realize that he’s not like original Red.
 The decision of the recolor was made by looking at the color patterns of Ganon and using them, so the player can see a direct relation between them. Other characteristics like clothing, size, etc… will be maintained.
