@@ -33,6 +33,7 @@ The decision of the recolor was made by looking at the color patterns of Ganon a
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Red1.png)Original Red![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Red1_.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Red1Color.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Red2.png)Possessed Red![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Red2_.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Red2Color.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Ganon.png)
 
 Ganon![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Ganon_.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GanonColor.png)		    					
+
 The pokémon art will be pixel art, because although in Pokémon Emerald the pokémon don’t appear out of the pokeball, the pixel art style suits in a nice way in the art of the world. And all their colors and main traits will also be maintained because we want the player to feel the essence of pokémon. In the image below we can see how the pixel art pokémon fit smoothly in the scenarios.![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/FirstScenario.png)
 ### Pokémon:
 The size of some pokémon are approximated, because we don’t know exactly how the original sizes are. In game some sizes will not be realistic, but that’s how the pokemon games usually were.
@@ -43,4 +44,5 @@ Two pokémon have been recolored too to fit better in the scenario, these are ge
 Like it’s seen in the scenario, golem and geodude fit better with the recolor.
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/FirstScenario.png)
 This could be one of our spritesheets, showing the art of the normal and special attack and other animations.
+
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GolemMoves.png)
