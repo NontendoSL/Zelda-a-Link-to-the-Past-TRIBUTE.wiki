@@ -70,5 +70,13 @@ This could be one of our spritesheets, showing the art of the normal and special
 # Objects
 # Animations
 # UI
-The UI in the Zelda world will mantain all the original art and style. In the Pokémon world we have designed a new UI. This new UI is a meta UI like the Zelda one and the UI of many Pokémon game. The art will be very similar to the UI and menu art from Pokémon Emerald, mantaining it's color and style.![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaUI.png)_In this image we can see clearly the original meta UI_![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonUI.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonMenu.png)_In this images we can see the original menus and meta UI from pokemon, like we said our art UI will be based in this ones_
+The UI in the Zelda world will mantain all the original art and style. In the Pokémon world we have designed a new UI. This new UI is a meta UI like the Zelda one and the UI of many Pokémon game. The art will be very similar to the UI and menu art from Pokémon Emerald, mantaining it's color and style.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaUI.png)
+
+_In this image we can see clearly the original meta UI_![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonUI.png)
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonMenu.png)
+
+_In this images we can see the original menus and meta UI from pokemon, like we said our art UI will be based in this ones_
 # Fonts
