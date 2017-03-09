@@ -39,7 +39,7 @@ The story is divided into FIVE DIFFERENT PARTS:
 + [General Analysis of the game](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/General-Analysis-of-the-Game)
 + [Game Design Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document)
 + [UI Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/UI-Document)
-+ [Audio Bible](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/Audio-Bible)
++ [Audio Bible](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible)
 + [Art Bible](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible)
 + [Tech Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document)
 + [QA Plan](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan)
