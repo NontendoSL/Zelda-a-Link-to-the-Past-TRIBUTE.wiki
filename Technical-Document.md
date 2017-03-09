@@ -96,6 +96,52 @@ Brofiler
 We only use the branches for testing. All the builds that we get both Alpha and Beta will be the main. Also fixes bugs.
 
 ## Version List
+Style:
+**[Big].[minor].[fixed bug]**
+
+Now you can see all versions:
+
+**0.1**
+```
+- 
+```
+**0.2**
+```
+- 
+```
+**0.3**
+```
+- 
+```
+**0.4**
+```
+- 
+```
+**0.5**
+```
+- 
+```
+**0.6**
+```
+- 
+```
+**0.7**
+```
+- 
+```
+**0.8**
+```
+- 
+```
+**0.9**
+```
+- 
+```
+**1.0**
+```
+- 
+```
+
 
 ## Changelist
 
