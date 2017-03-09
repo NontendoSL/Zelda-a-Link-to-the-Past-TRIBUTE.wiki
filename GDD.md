@@ -129,3 +129,40 @@ The world of pokémon will be copied and equal in art, but what is its core game
 #The Game World
 ###Overview
 Formerly it was said that there were two princesses who had the power to travel between worlds. These were entrusted with the mission of protecting the triforce, which was in Zelda world. The triforce is an artifact that grants a wish to whoever owns it, years later one of the princesss disappeared from their world and was taken to another one. It will be Aura of the world of Pokémon. She will call our hero Link, who will go in his quest to save her. She will tell him everything and will have to go find Zelda who has been kidnapped as well. Link will have to travel between the worlds to be able to gather the two amulets of each world and to be able to open the door of Power and enter the throne where the Triforce stands, but there Ganon wil try to obtain its power and conquer all worlds.
+
+##Zelda’s World
+Hyrule is medieval world where we can see  lots of races and fantastic beasts. There’s a huge castle in the where Princess Zelda and her father are staying. The house near to the castle belongs to Link’s uncle, who lives with him.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda-world.PNG)
+
+###Key Locations 
+* **The House of Link:** It is near the castle of Hyrule, it is small and it is the starting point of the player.
+* **The Castle of Hyrule:** Zelda is trapped inside. There are a lot of enemies in there.
+* **Pyramid of Power:** It contains the triforce.
+
+###Travel
+* First the player will appear in his house, Link from there will have to arrive at the castle of Hyrule that is above. In order to enter the castle the player will have to find a secret path because the main door will be closed. There he will find his uncle who had gone in search of the princess too. After that you will have to go to the dungeons where Zelda is located. When the player reaches the dungeons he will have to fight with a mini boss. This will open Zelda’s cell but Zelda won’t be there. Another princess who kidnapped Ganon, Aura, will be there instead. She will tell us that Zelda has gone to the pokemon world, which Ganon has invaded. She will give us 3 pokeballs and will teleport us to the pokemon world.When we get back from the world of pokémon, we appear in a sanctuary, there it will be an old man that tells us that to open the door we must have the two amulets, then we will have to fight Ganon and rescue the princess Zelda.
+
+###Weather
+* There will be no change in time, it will always be sunny.
+
+###Scale
+* To give us an idea of ​​the size of the actual region of Hyrule, it would be about 7,733 km², it should not be exactly that size, but it is to give us an idea of ​​how big Hyrule is.
+
+###Objects
+Objects that we can find by zones:
+* **Zone 1:Link house and surroundings.**
+* **Inside the house.**
+  * There will be a chest and will contain rupees.
+* **Around**
+  * In the pots next to the house, if we break them there will be one heart piece for each. 
+
+* **Zone 2:Hyrule castle.**
+* **Around.**
+ * If the player breaks the shrubs, they can either leave a rupee or a heart.
+* **Inside the Castle.**
+ * As we descend the well that leads to the drain, we will find Link's uncle, who will stop us and give us the shield and the sword.
+ * When killing the enemies that we find, they can leave us, a heart, rupees of green color or blue and red less frequently.
+ * In the chest we can find the bow.
+ * When we talk to Aura, he will give us the amulet of the Pokémon world, and three Poké Balls with their respective pokemons.
+
