@@ -1,5 +1,6 @@
 # Index
  * [The Legend of Zelda World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#the-legend-of-zelda-world)
+
 # The Legend of Zelda World
 All the music and sounds of the original game are mantained and we are not adding any new ones. We have decided to mantain the soundtrack because we want to preserve the true essence of the game, and we think that the best way is to mantain the soundtrack and original Fx.
 ## Soundtrack
