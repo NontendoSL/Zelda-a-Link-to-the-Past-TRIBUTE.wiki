@@ -1,1 +1,19 @@
-Welcome to the Zelda-a-Link-to-the-Past-TRIBUTE wiki!
+#**The Legend of Zelda: a Link to Pokémon World**
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda_PokemonWorld.png)
+
+This game is a tribute of the original game *The Legend of Zelda: a Link to the Past*. It's being developed by Nontendo SL, a group of CITM in Terrassa.
+
+We have taken the essence of this game and added our personal touch: an amazing journey to the Pokémon World. Link will become the best Pokémon trainer after fighting against some of them with his sword on his hand. Ganon has rapped the princess Zelda and you will have to do this travel to rescue him. 
+
+The story is divided into four diferent parts:
+
+**1) THE INTRODUCTION:** Link has to go to the Hyrule Castle to attend the princess distress call.
+
+**2) THE PLOT TWIST:** for the surprise of all, the princess who was in the prision is not Zelda, but May, the Pokémon princess who has came to Hyrule to tell to Link what's happening.
+
+**3) LITTLE CHANGES:** Link is teleported to Hoenn's Victory Road, the big cave near the Elite Four. He has to fight and overcome the obstacles inside it.
+
+**) BIG CHANGES:** when the Victory Road is over, Link meets Brendan, the Pokémon trainer who teaches the new mechanic: how to combat with Pokémons. Now, Link has to fight against the Elite Four and Ganonized Red, a Pokémon trainer possessed by Ganon.
+
+**) THE FINAL FIGHT:** Link has become one of the greatest Pokémon trainers, but now he has to afford the biggest obstacle in the Pyramide of the Power, the final boss Ganon...
