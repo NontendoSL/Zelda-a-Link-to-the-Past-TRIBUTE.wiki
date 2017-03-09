@@ -577,13 +577,13 @@ List of objects that we find in the world of Zelda, where we find them and what 
 ##Pokemon items
 List of objects that we find in the Pokémon world, where they are and what they do.
 
-* **Coach card:** This card is given to us by Bruno (protagonist of the emerald Pokemon game), he will serve as a tutorial in pokemon combat and when we defeat him he will give us the card.
+* **Coach card:** This card is given to us by Brendan (protagonist of the emerald Pokemon game), he will serve as a tutorial in pokemon combat and when we defeat him he will give us the card.
 
 * **Pokemon money:** When entering the building of the pokemon league, we will see the store, there we can exchange the rupees for Pokemon. The change is 1 rupee = 160 pokecoins.
 
-* **Pokemon Amulet:** Aura will give it to us when we rescue her from the castle dungeon. It will allow us to enter the Pokemon world.
+* **Pokemon Amulet:** May will give it to us when we rescue her from the castle dungeon. It will allow us to enter the Pokemon world.
 
-* **Pokeballs:** Aura gives them to us, with them we can fight in the world of Pokemon. There are three of them and each one contains a pokemon.
+* **Pokeballs:** May gives them to us, with them we can fight in the world of Pokemon. There are three of them and each one contains a pokemon.
 
 * **Prison Ball:** Item that is given to us by Red possessed by Ganon when we defeat him. It is the most important object of the whole game, this ball can capture any enemy inside it. It is designed to get Ganon inside but if the player uses it with a normal enemy he will lose it, but then he will be able to use that pokemon to fight.
 
