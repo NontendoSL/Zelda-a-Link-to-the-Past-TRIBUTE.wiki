@@ -19,6 +19,12 @@ Build Delivery Method
 ## UML
 
 ## Code Style
+`
+void Test_Wiki()
+{
+
+}
+`
 
 ## Target Hardware
 
