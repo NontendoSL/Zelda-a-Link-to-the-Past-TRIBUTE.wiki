@@ -8,12 +8,12 @@ We have taken the essence of this game and added our personal touch: an amazing 
 
 The story is divided into four diferent parts:
 
-**1) THE INTRODUCTION:** Link has to go to the Hyrule Castle to attend the princess distress call.
+** 1) THE INTRODUCTION:** Link has to go to the Hyrule Castle to attend the princess distress call.
 
-**2) THE PLOT TWIST:** for the surprise of all, the princess who was in the prision is not Zelda, but May, the Pokémon princess who has came to Hyrule to tell to Link what's happening.
+** 2) THE PLOT TWIST:** for the surprise of all, the princess who was in the prision is not Zelda, but May, the Pokémon princess who has came to Hyrule to tell to Link what's happening.
 
-**3) LITTLE CHANGES:** Link is teleported to Hoenn's Victory Road, the big cave near the Elite Four. He has to fight and overcome the obstacles inside it.
+** 3) LITTLE CHANGES:** Link is teleported to Hoenn's Victory Road, the big cave near the Elite Four. He has to fight and overcome the obstacles inside it.
 
-**) BIG CHANGES:** when the Victory Road is over, Link meets Brendan, the Pokémon trainer who teaches the new mechanic: how to combat with Pokémons. Now, Link has to fight against the Elite Four and Ganonized Red, a Pokémon trainer possessed by Ganon.
+** 4) BIG CHANGES:** when the Victory Road is over, Link meets Brendan, the Pokémon trainer who teaches the new mechanic: how to combat with Pokémons. Now, Link has to fight against the Elite Four and Ganonized Red, a Pokémon trainer possessed by Ganon.
 
-**) THE FINAL FIGHT:** Link has become one of the greatest Pokémon trainers, but now he has to afford the biggest obstacle in the Pyramide of the Power, the final boss Ganon...
+** 5) THE FINAL FIGHT:** Link has become one of the greatest Pokémon trainers, but now he has to afford the biggest obstacle in the Pyramide of the Power, the final boss Ganon...
