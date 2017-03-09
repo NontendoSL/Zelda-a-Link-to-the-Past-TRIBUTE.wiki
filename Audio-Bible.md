@@ -53,7 +53,7 @@ SpinEnergy
 
 ...
 # POKÉMON WORLD
-Like in the Zelda world, in the Pokémon world we will also mantain the original soundtrack and fx, because like in The Legend of Zelda, we want the player to feel the essence of the original game. 
+Like in the Zelda world, in the Pokémon world we will also mantain the original soundtrack and fx, because like in The Legend of Zelda, we want the player to feel the essence of the original game. Some sounds still need to be extracted from the game.
 ## Pokémon Soundtrack
 [Pokémon Soundtrack:](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/tree/master/AUDIO/MUSIC/POKEMON)
 
