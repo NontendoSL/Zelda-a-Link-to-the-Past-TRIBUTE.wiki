@@ -39,7 +39,7 @@
     * [Brendan](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Brendan)
     * [Joy Nurse](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#joy-nurse)
     * [Shop Dude](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#shop-dude)
- * [Pokemons](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#pokemons)
+ * [Pokèmons](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#pokemons)
     * [Blaziken](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#blaziken)
     * [Swampert](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#swampert)
     * [Sceptile](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#sceptile)
@@ -379,7 +379,7 @@ Third member of the Elite Four, specialized in Ice Pokemon. She has to test ever
 * **Dialog**
 _I’m going to freeze you with my moves!_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Glacia.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Nivea.png)
 
 ###Drake
 Fourth and last member of the Elite Four. Old man with a lot of experience in battling. He has to challenge every trainer that aims to beat the Pokemon League. He’s located in the fourth plant of the Pokemon League building.
@@ -387,6 +387,29 @@ Fourth and last member of the Elite Four. Old man with a lot of experience in ba
 _Show me what you’ve got, kid in green clothes! This battle will make the world tremble!_
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dracon.png)
+
+##Red(Possesed by Ganon)
+Evil appearance of Ganon in the Pokemon World. He’s a puppet controlled by him and follows his orders. He will be our last challenge in the Pokemon World. If we win we will get the Prison Ball to be able to rescue Zelda. The Pokemon Amulet will react to that, bringing us back to the Zelda World. He will be located in the last floor of the Pokemon League.
+* **Dialog**
+_I see you’ve reached my personal servant. That’s incredible but this guy has the most powerful pokemon in the world! He won’t lose to you. Soon I’ll make my dreams come true!_
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Red2.png)
+
+
+##Brendan
+He’s a pokemon trainer. Son of an important Gym Leader and friend of May. He will teach us the basic mechanics of pokemon combat and will give us an item necessary to enter the Pokemon League. He will be located to the exit of the Victory Road.
+* **Dialog**
+_Woah, I’ve never seen someone like you around. You seem to not be experienced at all in battling. Let me teach you a couple of things!_
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Bruno.png)
+
+
+
+
+
+
+
+
 
 
 
