@@ -133,9 +133,12 @@ We will use **Brofiler** to check the performance of all modules/classes in our 
 [Web Brofiler](http://brofiler.com/)
 
 [Github Brofiler](https://github.com/bombomby/brofiler)
+
+
 ## Branching Policy
 
 We only use the branches for testing. All the builds that we get both Alpha and Beta will be the main. Also fixes bugs.
+
 
 ## Version List
 Style:
@@ -207,8 +210,10 @@ Polish
 
 
 ## Changelist
+We use Github.
+
 
 ## Build Delivery Method
-
+El juego estara comprimido en un zip y dentro estara el executable con los dll y un data.zip donde estara toda la info de los mapas, las imagenes y audios. Tambien el readme.md y un config.xml.
 
 
