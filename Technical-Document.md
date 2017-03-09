@@ -228,6 +228,6 @@ We use Github.
 
 
 ## Build Delivery Method
-El juego estara comprimido en un zip y dentro estara el executable con los dll y un data.zip donde estara toda la info de los mapas, las imagenes y audios. Tambien el readme.md y un config.xml.
+The game will be compressed in a zip and it will contain an executable with the dll and a data.zip where all the info will be (maps, pictures, audios). It will also contain the README.md and a config.xml.
 
 
