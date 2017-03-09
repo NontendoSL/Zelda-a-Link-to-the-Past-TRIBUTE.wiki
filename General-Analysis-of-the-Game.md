@@ -13,8 +13,10 @@ The essence of this idea is that we all love crossovers, and we all want to see 
 ##TECHNICAL PROFILE
 ### Requeriments
 - [Look in Tech Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#target-hardware)
+
 ### Resolution
 - The original resolution is 256x224 pixels, But in our game it will be 512x448 with scale x2.
+
 ### FPS
 - [Look in Tech Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#performance-bugdgets)
 
