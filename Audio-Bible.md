@@ -8,4 +8,6 @@ Like in the Zelda world, in the Pokémon world we will also mantain the original
 ## Soundtrack
 [Pokémon Red battle](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/AUDIO/MUSIC/POKEMON/PokemonChampionBattle.ogg)
 
+[Pokémon Red battle](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/AUDIO/MUSIC/POKEMON/PokemonChampionBattle.mp3)
+
 ## Fx
