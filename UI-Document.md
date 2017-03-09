@@ -1,19 +1,20 @@
-# UI DOCUMENT
-
-
-
+# INDEX 
+ * [INTRODUCTION](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/UI-Document/#introduction)
+ * [GAME MENU UI](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/UI-Document/#game-menu-ui)
+ * [INGAME ZELDA UI](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/UI-Document/#ingame-zelda-ui)
+ * [INGAME POKÉMON UI](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/UI-Document/#ingame-pokémon-ui)
 
 # INTRODUCTION
 
 This document provides a description of the Zelda a link between worlds user interface.
-The purpose of it is to provide all the elements and tools necessary to use and understand the functionality of the interface. The next diagrams and concepts will be applied in the final user interface of the game, with the possibility of minor tweaks after testing it.
-We will divide it in three different parts:
-- Game Menu UI
-- InGame Zelda UI
-- InGame Pokemon UI
+The purpose of it is to provide all the necessary elements and tools to use and understand the functionality of the interface. The next diagrams and concepts will be applied in the final user interface of the game, with the possibility of minor tweaks after testing it.
+We will divide it in **three different parts**:
+ * Game Menu UI
+ * InGame Zelda UI
+ * InGame Pokémon UI
 
 ## GAME MENU UI
-We will keep the same menu as the original Zelda
+We will keep the same menu as the original *Zelda: a Link to the Past*
 
 (foto)
 
