@@ -42,6 +42,8 @@ bool Function_Test();
 ```cpp
 test.cpp
 
+#include "Test.h"
+
 bool Function_Test()
 {
     return true;
@@ -109,35 +111,35 @@ private:
 
 
 
-
 ## Target Hardware
 
-Our game need a Pc 32Bits and at least Windows XP
+Our game need a Pc 32Bits and at least Windows 7
 
 ## Performance Bugdgets
 
-We decide use a frame cap of 60.
-Tenemos un total de ~17 milisegundos en cada Update, entonces vamos a repartir este tiempo para todos los modulos:
+We decided to make the game work at 60 fps. So, we have a total of ~ 17 milliseconds in each Update, so we will distribute this time for all modules:
 ```cpp
-Collision: '3ms'
-EntityElementsScene: 'Total 14ms'
-    Player: '4ms'
-    DynObjects: '3ms'
-    NPCs: '5ms'
-Scene: '2ms'
+Time in ms:
+    Collision: '3ms'
+    EntityElementsScene: 'Total 14ms'
+        Player: '4ms'
+        DynObjects: '3ms'
+        NPCs: '5ms'
+    Scene: '2ms'
 ```
+
 **Brofiler**
 
-We use Brofiler "para asegurarnos de cumplir el tiempo que se le dedicara a cada proceso".
-
-
+We will use Brofiler to check the performance of all modules/classes in our game.
+[Web Brofiler](http://brofiler.com/)
+[Github Brofiler](https://github.com/bombomby/brofiler)
 ## Branching Policy
 
 We only use the branches for testing. All the builds that we get both Alpha and Beta will be the main. Also fixes bugs.
 
 ## Version List
 Style:
-**[Big].[minor].[fixed bug]**
+**[Big Update].[minor Update].[fixed bug]**
 
 Now you can see all versions:
 
