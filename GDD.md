@@ -19,23 +19,54 @@
  * [Gameplay](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#gameplay)
 * [The Game World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#the-game-world)
  * [Zelda’s World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Zelda’s-World)
-    * [Key Locations ](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#key-locations )
-    * [Travel](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#travel)
-    * [Weather](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#weather)
-    * [Scale](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#scale)
-    * [Objects](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#general-features)
-    * [Day and Night](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#day-and-night)
-    * [Time](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#time)
-    * [Zelda Map Design](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#zelda-map-design)
  * [Pokemon World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Pokemon-World)
-    * [Key Locations ](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#key-locations )
-    * [Travel](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#travel)
-    * [Weather](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#weather)
-    * [Scale](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#scale)
-    * [Objects](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#general-features)
-    * [Day and Night](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#day-and-night)
-    * [Time](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#time)
-    * [Zelda Map Design](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#zelda-map-design)
+* [characters](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Characters)
+ * [Link](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#link)
+ * [NPC’s](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#npc’s)
+    * [Zelda](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#zelda)
+    * [Links's uncle](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#links's unlce)
+    * [Old Richy](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#old-richy)
+    * [Ganon](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#ganon)
+    * [Elite Knight](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#elite-knight)
+    * [Knight](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#knight)
+    * [Ball & Chain Trooper](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#ball-&-chain- trooper)
+    * [May](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#may)
+    * [Sidney](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Sidney)
+    * [Phoebe](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#phoebe)
+    * [Glacia](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#glacia)
+    * [Drake](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#drake)
+    * [Red(Possesed by Ganon)](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Red(possesed-by-ganon))
+    * [Brendan](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Brendan)
+    * [Joy Nurse](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#joy-nurse)
+    * [Shop Dude](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#shop-dude)
+ * [Pokemons](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#pokemons)
+    * [Blaziken](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#blaziken)
+    * [Swampert](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#swampert)
+    * [Sceptile](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#sceptile)
+    * [Golem](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#golem)
+    * [Geodude](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#geodude)
+    * [Golbat](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#golbat)
+    * [Crawdauwnt](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#ball-&-chain- trooper)
+    * [Absol](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#absol)
+    * [Shiftry](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#shiftry)
+    * [Dusclops](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#dusclops)
+    * [Banette](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#banette)
+    * [Sableye](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#sableye)
+    * [Saleo](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#saleo)
+    * [Walrein](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#walrein)
+    * [Glalie](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#glalie)
+    * [Salamence](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Salamence)
+    * [Flygon](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#flygon)
+    * [Altaria](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#altaria)
+    * [Mewtwo](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#mewtwo)
+    * [Groudon](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#groudon)
+    * [Raikou](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#raikou)
+
+
+
+    
+
+
 
 #**GAME VISION**
 ###Philosophy
@@ -243,3 +274,63 @@ Objects that we can find by zones:
 
 ###Pokemon Map Design
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/VictoryRoad123.png)
+
+#**CHARACTERS**
+
+##Link
+
+Link is the official name of the hero. In our game every player will be able to choose whatever name they want. Link never talks because the player has to identify with him and believe that he’s the true hero.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link.png)
+
+###The Hero's Journey
+Link is a young hero living with his uncle. He had never had a sword and shield in his hands. One night his uncle disappears from the house saying that he has to go to the castle for some matters, but later someone will telepathically tell us a maid with us saying that he needs help, Drain there he will find his uncle badly injured Link tells what he has To do and this is immediately set in motion, once it reaches the dungeons where one of the maidens was, who are facing a gentleman who guarded her not to rescue her, beating him loose the key of the cell with the key can Releasing Aura, one of the maidens. This puts you in the loop of what Ganon plot, and teleports you to the world of Pokémon to be able to rescue Zelda. Once in the world pokémon will appear in front of the cave of the street Victoria. Cave where the strongest coaches go to the league to defeat the high command, in this cave Link that uses special objects to be able to break through. When you leave this cave you can head to the city Colosalia. You can not enter the building since we do not have a coach card. You will have to talk to Bruno, he will challenge you and if you win, you will get one with which we can enter the building. Inside the building in the magazines to the nurse The joy that no currencies to the Pokemon and to the side a dependent that is very interested in the rupees that we have, what the clouds change for the being able to buy the objects that help us in the Combats of the high command. Brothers who challenge the high that I command one by one. Once defeated to the high that command retituló to the previous one that gained the league, this is Red but is possessed by gain and to free of spell of Ganon we must win to him. When defeating it Talk to us and click on a ball of Cell a ball of Poké that allows to capture anything with it. After going to a room where Aura returns and will not say that Zelda is no longer here and that is in the pyramid of power that is in Triforce. No teleportation there and Being in the pyramid of Power we will find in the old Ric who was one of the seven wise men who protected Hyrule and that as last request Zelda gave the Sheikah amulet in order to open the door of power. This one in the entrance and in the we will be able to enter and to be able to fight against the true Ganon.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/The_travel.PNG)
+
+###Where the story begins
+He will start in his uncle’s house sleeping. From there he will start his journey.
+
+###Appearance of the hero
+Link is a guy who does not speak, since the player has to identify with him, the player has to believe that he is a hero.
+
+Link has green clothes, in our game Link has pink hair, has brown boots, and when he receives the shield and the sword carries them always equipped.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link_.png)
+
+##NPC’s
+
+###Zelda
+She’s a member of the Hyrule royal family and the mortal incarnation of the Hylia Goddess. Saving her will be the final target of the game. She will be located in the Room of Power inside the Pyramid of Power along with Ganon.
+
+* **Dialog**
+_Link, I’m going out for a bit, but there’s no need for you to worry. I’ll be back by morning, but I don’t want you leaving the house until then…_
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda.png)
+
+
+###Links's uncle
+A well-known swordsman in his young years. He answers Zelda’s call for help, who is apparently imprisoned in Hyrule Castle. First he will be in his house while Link is sleeping and then he will give Link the Sword and Shield after he finds him wounded in the secret subterranean passage to the Castle.
+
+* **Dialog**
+_Link, I’m going out for a bit, but there’s no need for you to worry. I’ll be back by morning, but I don’t want you leaving the house until then…_
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link'sUncle.png)
+
+###Old Richy
+Old Sage from Hyrule. Princess Zelda trusts him a lot. Because of that she gives him the Sheikah Amulet before being captured by Ganon, so Link can complete his quest. He will give the Sheikah Amulet to Link to open the Door of Power. He will be located in the Sanctuary by the Door or Power
+
+
+* **Dialog**
+_Hi, Link. I’ve been waiting for you. Take this amulet. Use them both to open the Gate of Power. Hurry up and save Princess Zelda!_
+
+###Ganon
+Alternative form of Ganondorf. The King of Evil, main game antagonist. He’s got the Triforce of Power, magic powers and a huge physical strength. He kidnaps princess Zelda, forcing Link to start the adventure though Pokemon and Zelda worlds to rescue her.
+
+* **Dialog**
+I never imagined a boy like you could give me so much trouble. But I will never give you Zelda back. I will destroy you and make my wish to conquer both Zelda and Pokemon worlds come true without delay!
+
+
+
+
+
