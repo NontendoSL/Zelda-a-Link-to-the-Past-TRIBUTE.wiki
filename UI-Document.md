@@ -2,7 +2,7 @@
  * [INTRODUCTION](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/UI-Document/#introduction)
  * [GAME MENU UI](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/UI-Document/#game-menu-ui)
  * [INGAME ZELDA UI](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/UI-Document/#ingame-zelda-ui)
- * [INGAME POKÉMON UI](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/UI-Document/#ingame-pokémon-ui)
+ * [INGAME POKÉMON UI](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/UI-Document/#ingame-pokemon-ui)
 
 # INTRODUCTION
 
