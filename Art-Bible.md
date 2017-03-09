@@ -72,7 +72,7 @@ This could be one of our spritesheets, showing the art of the normal and special
 # UI
 The UI in the Zelda world will mantain all the original art and style. In the Pokémon world we have designed a new UI. This new UI is a meta UI like the Zelda one and the UI of many Pokémon game. The art will be very similar to the UI and menu art from Pokémon Emerald, mantaining it's color and style.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaUI.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaMenu.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaUI.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaMenu.jpg)
 
 _In this images we can see clearly the original Zelda meta UI and it's menu_
 
