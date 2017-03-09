@@ -79,32 +79,35 @@ How we organize and work
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Version_Releases.png)
 
-## • Planing Gantt
-
-•  (Link to the past)
+## [• Project Releases Schedule](https://drive.google.com/file/d/0Byz2e1uyBbg4TEk3NTNHbFBrWG8/view?usp=sharing)
 
 
 ## • Resources list
 
 ### •  Roles:
- • Lead
- • Lead Artist
- • Lead Programmer
- • UI Programmer
- • Project Manager
- • QA Tester
+ • Lead: The team needs to be cohesive, lead has this responsability also he represents the team and helps all roles.
+
+ • Lead Artist: In charge of design and concept of videogame art and supervision of it.
+
+ • Lead Programmer: In charge of videogame structure, engine creation, 
+
+ • UI Programmer: In charge of all the UI that videogame needs.
+
+ • Project Manager: In charge of the 
+
+ • QA Tester: Secure that the game is efficient and polished, also identifies some design failures.
+
 
 ### • Software:
 
- • Photoshop:
+ • Photoshop: creation and edition of sprites, animations, concepts art. 
 
- • Visual Studio:
+ • Visual Studio: generates the engine of the videogame.
 
- • Tiled:
+ • Tiled: creation and edition of tilemaps and sprites.
 
- • Github:
+ • Github: management and team communication for files and code.
 
- • Microsoft Office:
+ • Microsoft Office: creation and edition of all documentation needed.
 
-
-
+![Github](http://people.csail.mit.edu/spillai/icons/github.png)
