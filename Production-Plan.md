@@ -11,7 +11,7 @@
 
     * [Project Releases Schedule](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#project-releases-schedule)
 
- * [RESOURCES LIST](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#-resources-list)
+ * [RESOURCES LIST](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan/_edit#resources-list)
 
 # CONTINGENCY LIST
 ###**Cases to consider:**          
