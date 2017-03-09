@@ -16,7 +16,7 @@ We will divide it in **three different parts**:
 ## GAME MENU UI
 We will keep the same menu as the original *Zelda: a Link to the Past*
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/11.jpg) 
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/11.jpg) 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/12.jpg)
 
 We have 3 slots for savegames, indicating the nickname and lives of the player, and we have aswell the option of erasing or copy a savegame.
