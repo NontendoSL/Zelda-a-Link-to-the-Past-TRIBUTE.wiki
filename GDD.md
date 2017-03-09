@@ -18,6 +18,15 @@
  * [Game Pilars](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#game-pilars)
  * [Gameplay](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#gameplay)
 * [The Game World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#the-game-world)
+ * [Zelda’s World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Zelda’s-World)
+    * [Key Locations ](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#key-locations )
+    * [Travel](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#travel)
+    * [Weather](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#weather)
+    * [Scale](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#scale)
+    * [Objects](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#general-features)
+    * [Day and Night](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#day-and-night)
+    * [Time](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#time)
+    * [Zelda Map Design](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#zelda-map-design)
 
 #Game Vision
 ###Philosophy
@@ -166,3 +175,22 @@ Objects that we can find by zones:
  * In the chest we can find the bow.
  * When we talk to Aura, he will give us the amulet of the Pokémon world, and three Poké Balls with their respective pokemons.
 
+###Day and Night
+* In some areas it will be night, others will be day. But in the game you will not see a clear transition in which you see a change of dawn, mid-afternoon or night.
+
+###Time
+* There will be no time in the game.
+
+###Zelda Map Design
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/LinkHouse_IndoorDesign.png)
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/LinkHouse_MapDesign.png)
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/SecretCastleRoom.png)
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/CastleFirstPart.png)
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/FinalCastleRoom.png)
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/FinalBoss.png)
