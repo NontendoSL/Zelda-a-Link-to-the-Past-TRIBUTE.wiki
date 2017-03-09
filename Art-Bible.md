@@ -67,6 +67,7 @@ This could be one of our spritesheets, showing the art of the normal and special
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GolemMoves.png)
 # World and environment
+In our game the The Legend of Zelda world art will be the same like in every aspect to mantain the essence of the game. We don't have day and night and rain cicles, so Hyrule will be a permanent sunny place. The Pokémon world will also mantain it's art. Hoenn is also a region without day and night and rain cicles, so the weather and the ilumination in both worlds will feel similar. There are plenty of images from both worlds in all the document.
 # Objects
 # Animations
 # UI
@@ -80,3 +81,4 @@ _In this images we can see clearly the original Zelda meta UI and it's menu_
 
 _In this images we can see the original menus and meta UI from pokemon, like we said our art UI will be based in this ones_
 # Fonts
+We will use the original fonts from both games, because we want to mantain the game essence, so we won't use or create any other Font. Every font will be used only in it's game.
