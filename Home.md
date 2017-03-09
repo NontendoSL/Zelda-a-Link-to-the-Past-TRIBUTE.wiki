@@ -30,12 +30,29 @@ The story is divided into four diferent parts:
 
 **Art:** [Sergio Alvarez](https://github.com/Sergio111)
 
-**Code:** [Elliot Jimenez](https://github.com/elliotjb) @elliotmjb
+**Code:** [Elliot Jimenez](https://github.com/elliotjb)
 
 **QA:** [Albert Llopart](https://github.com/albertllopart)
 
 **Game Design:** [Sergio Saez](https://github.com/dreedcon)
 
 **UI:** [Marc Fabián](https://github.com/xDragan)
+
+##INDEX##
+
++ [Home](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki)
++ [General Analysis of the game](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/General-Analysis-of-the-Game)
++ [Game Design Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD)
++ [UI Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki)
++ [Audio Bible](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/Audio-Bible)
++ [Art Bible](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible)
++ [Tech Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/Technical-Document)
++ [QA Plan](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/QA-Plan)
++ [Production Plan](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan)
+
+
+
+
+
 
 
