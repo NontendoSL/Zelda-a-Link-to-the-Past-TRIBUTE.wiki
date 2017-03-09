@@ -62,3 +62,8 @@ Like it’s seen in the scenario, golem and geodude fit better with the recolor.
 This could be one of our spritesheets, showing the art of the normal and special attack and other animations.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GolemMoves.png)
+# World and environment
+# Objects
+# Animations
+# UI
+# Fonts
