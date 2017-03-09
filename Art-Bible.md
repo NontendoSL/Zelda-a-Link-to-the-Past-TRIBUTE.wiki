@@ -7,7 +7,7 @@ The art style in our game will be exactly like the original one, pixel art. We w
 
 _The Legend of Zelda a Link to the Past_![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/EmeraldExample.png)_Pokémon Emerald_
 # Camera
-The camera will also be maintained form the original games. It's a camera that follows the character from above. In our cinematic or narrative moments the camera will be exactly the same. In The Legend of Zelda world, the camera makes a fade when arriving to a limit, in the original Pokémon Emerald game, this didn't happen, but in our Pokémon world this will happen. It can be seen in the images the style part the camera of both games.
+The camera will also be maintained form the original games. It's a camera that follows the character from above. In our cinematic or narrative moments the camera will be exactly the same. In The Legend of Zelda world, the camera makes a fade when arriving to a limit, in the original Pokémon Emerald game, this didn't happen, but in our Pokémon world this will happen. It can be seen in the images of the style part the camera of both games.
 # Color
 About the color in the game, we haven't changed any scenario color and art, so the main color palettes are mantained. We have changed some character's color, but we explain it in the character part. Some of the color palettes of scenarios that we are going to use are:![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/LinkHouse.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/LinkHouseColor.png)
 
