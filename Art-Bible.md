@@ -70,6 +70,7 @@ This could be one of our spritesheets, showing the art of the normal and special
 In our game the The Legend of Zelda world art will be the same like in every aspect to mantain the essence of the game. We don't have day and night and rain cicles, so Hyrule will be a permanent sunny place. The Pokémon world will also mantain it's art. Hoenn is also a region without day and night and rain cicles, so the weather and the ilumination in both worlds will feel similar. There are plenty of images from both worlds in all the document.
 # Objects
 # Animations
+The animations of the Zelda world will be the original ones, without changing anything, because we want Link and all the enemies to attack like in the original game. In the pokémon world, with our new combat style we will use animations from Pokémon Mistery Dungeon Red Rescue Team, because they fit really well in our combat style and they are very cohesive with the pokemon sprites.![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GolemMoves.png)_In the images we can see some of our animation spritesheets_
 # UI
 The UI in the Zelda world will mantain all the original art and style. In the Pokémon world we have designed a new UI. This new UI is a meta UI like the Zelda one and the UI of many Pokémon game. The art will be very similar to the UI and menu art from Pokémon Emerald, mantaining it's color and style.
 
@@ -83,4 +84,4 @@ _In this images we can see the original menus and meta UI from pokemon, like we 
 # Fonts
 We will use the original fonts from both games, because we want to mantain the game essence, so we won't use or create any other Font. Every font will be used only in it's game.![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaFont.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonFont.jpg)
 
-In the images we can see both fonts ingame.
+_In the images we can see both fonts ingame_
