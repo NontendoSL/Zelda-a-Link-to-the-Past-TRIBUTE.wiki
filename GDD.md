@@ -35,7 +35,7 @@
     * [Phoebe](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#phoebe)
     * [Glacia](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#glacia)
     * [Drake](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#drake)
-    * [Red(Ganon)](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Red(ganon))
+    * [Red Ganon](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Red-ganon)
     * [Brendan](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Brendan)
     * [Joy Nurse](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#joy-nurse)
     * [Shop Dude](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#shop-dude)
@@ -388,7 +388,7 @@ _Show me what you’ve got, kid in green clothes! This battle will make the worl
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dracon.png)
 
-##Red(Ganon)
+##Red Ganon
 Evil appearance of Ganon in the Pokemon World. He’s a puppet controlled by him and follows his orders. He will be our last challenge in the Pokemon World. If we win we will get the Prison Ball to be able to rescue Zelda. The Pokemon Amulet will react to that, bringing us back to the Zelda World. He will be located in the last floor of the Pokemon League.
 * **Dialog**
 _I see you’ve reached my personal servant. That’s incredible but this guy has the most powerful pokemon in the world! He won’t lose to you. Soon I’ll make my dreams come true!_
