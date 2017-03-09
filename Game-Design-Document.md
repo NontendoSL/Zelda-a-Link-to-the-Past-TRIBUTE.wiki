@@ -423,7 +423,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ###Golbat
 
-
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Golbat.PNG)
 
 * **Ability:**Wild Pokemon that will be found flying inside Victory Road. No special ability whatsoever.
 
