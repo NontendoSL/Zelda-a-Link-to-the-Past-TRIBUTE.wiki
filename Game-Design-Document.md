@@ -11,7 +11,7 @@
 #**INDEX**
 * [GAME VISION](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#game-vision)
  * [Philosophy](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#philosophy)
- * [Common Questions](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#Common-Questions)
+ * [Common Questions](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#common-questions)
 * [FEATURE SET](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#feature-set)
  * [General Features](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#general-features)
  * [History Features](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#history-features)
