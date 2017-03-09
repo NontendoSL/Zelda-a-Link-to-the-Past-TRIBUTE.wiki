@@ -93,7 +93,7 @@ How we organize and work
 ## [Project Releases Schedule](https://drive.google.com/file/d/0Byz2e1uyBbg4TEk3NTNHbFBrWG8/view?usp=sharing)
 
 
-## Resources list
+# RESOURCES LIST
 
 ### Roles:
  • Lead: The team needs to be cohesive, lead has this responsability also he represents the team and helps all roles.
