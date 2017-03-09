@@ -60,7 +60,7 @@ Diagram flow-chart:
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/15.jpg)
 
-##POKEMON WORLD UI
+##INGAME POKEMON UI
 
 Once we move to the pokemon world, the hud will remain the same as in zelda world, but the gems will appear grey (they don’t have any value in that world), while we remain on the Victory Road (once we go out, the UI will change).
 
