@@ -102,12 +102,12 @@ Our game need a Pc 32Bits and at least Windows XP
 We decide use a frame cap of 60.
 Tenemos un total de ~17 milisegundos en cada Update, entonces vamos a repartir este tiempo para todos los modulos:
 ```cpp
-    Collision: '3ms'
-    EntityElementsScene: 'Total 14ms'
-        Player: '4ms'
-        DynObjects: '3ms'
-        NPCs: '5ms'
-    Scene: '2ms'
+Collision: '3ms'
+EntityElementsScene: 'Total 14ms'
+    Player: '4ms'
+    DynObjects: '3ms'
+    NPCs: '5ms'
+Scene: '2ms'
 ```
 **Brofiler**
 
