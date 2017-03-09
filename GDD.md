@@ -22,7 +22,7 @@
  * [Pokemon World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Pokemon-World)
 * [characters](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Characters)
  * [Link](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#link)
- * [NPC’s](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#npc’s)
+ * [NPC's](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#npc's)
  * [Pokèmons](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#pokemons)
 
 
@@ -261,7 +261,7 @@ Link has green clothes, in our game Link has pink hair, has brown boots, and whe
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link_.png)
 
-##NPC’s
+##NPC's
 
 ###Zelda
 She’s a member of the Hyrule royal family and the mortal incarnation of the Hylia Goddess. Saving her will be the final target of the game. She will be located in the Room of Power inside the Pyramid of Power along with Ganon.
