@@ -8,14 +8,14 @@
  * [Color](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#color)
 
  * [Characters](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#characters)
-  * [The Legend of Zelda World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#the-legend-of-zelda-world)
-  * [Pokémon World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#pokémon-world)
+  * [The Legend of Zelda World Character](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#the-legend-of-zelda-world-characters)
+  * [Pokémon World Characters](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#pokémon-world-characters)
 
  * [World and environment](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#world-and-environment)
 
  * [Objects](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#objects)
-  * [The Legend of Zelda World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#the-legend-of-zelda-world)
-  * [Pokémon World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#pokémon-world)
+  * [The Legend of Zelda World Objects](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#the-legend-of-zelda-world-objects)
+  * [Pokémon World Objects](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#pokémon-world-objects)
  * [Animations](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#animations)
 
  * [UI](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#ui)
@@ -38,7 +38,7 @@ _Link's house area_![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link
 
 _Victory Road_
 # Characters
-## The Legend of Zelda World
+## The Legend of Zelda World Characters
 In the Legend of Zelda world, all characters will maintain the original art from The Legend of Zelda a Link to the past. We will maintain the art, because our game and its narrative is based in the change of world and our objective is that the player feels and sees everything perfectly cohesive and familiar, so we will not change the original The Legend of Zelda art to maintain this effect. That means that the color, the size, the clothing, etc… will be maintained.
 ### Link:
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link.png)
@@ -54,7 +54,7 @@ In the Legend of Zelda world, all characters will maintain the original art from
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link'sUncle_.png)
 
 We have only added in the art bible the most important characters from our game, because like we said all the art in all of the characters from this world will be maintained.
-## Pokémon World
+## Pokémon World Characters
 In the Pokémon world the majority of the characters will maintain the original art from Pokémon Emerald because we want the player to feel that he’s in a strange world and he’s the only element that doesn’t fit in the world. That means that the color style and clothing will be exactly the same. The original style is pixel art, with very few details, so the player can’t see facial expressions.
 ### Elite 4 members:
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sixto.png)Sidney  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sixto_.png)
@@ -94,9 +94,9 @@ In our game the The Legend of Zelda world art will be the same like in every asp
 # Objects
 In the world of Zelda, the objects that we are going to use will have the original art of the game, like always that's made to mantain the essence of the game. We will have some new items, but it's art has to be very similar to the original item art to be very cohesive. In the pokemon world, the item art of the objects that we will have will be the original one to also mantain the essence of the game. We will have also one or two new items, and it's art has also to be like the original one to be cohesive too.
 
-## The Legend of Zelda World:
+## The Legend of Zelda World Objects
 Heart Container![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Heart.png)Hook![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Hook.png)Bombs![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Bombs.png)Bow and arrows![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Bow.png)Sheikah Amulet![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/SheikahAmulet.png)Green rupee![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GreenRupee.png)Blue rupee![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/BlueRupee.png)Red rupee![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/RedRupee.png)
-## Pokémon world:
+## Pokémon World Objects
 # Animations
 The animations of the Zelda world will be the original ones, without changing anything, because we want Link and all the enemies to attack like in the original game. In the pokémon world, with our new combat style we will use animations from Pokémon Mistery Dungeon Red Rescue Team, because they fit really well in our combat style and they are very cohesive with the pokemon sprites.
 
