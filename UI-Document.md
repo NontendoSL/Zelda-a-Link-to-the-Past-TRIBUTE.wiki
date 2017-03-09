@@ -56,7 +56,7 @@ Till here, the interface is just HUD, once the player press start, the ingame me
 
 Diagram flow-chart:
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/15.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/15.jpg)
 
 Once we move to the pokemon world, the hud will remain the same as in zelda world, but the gems will appear grey (they don’t have any value in that world), while we remain on the Victory Road (once we go out, the UI will change).
 
@@ -95,14 +95,14 @@ We show aswell the hp bar, the name of the pokemon and its gender.
 
 -	**BAG**: It opens our bag that contains all the items we have (only the pokemon ones) as shown here: 
 
-(foto)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/bag inventory.jpg)
 
 We show all the items on a list, with its ammount, sprite and description of the use.
 'Provisional background sprite'.
 
 -	**LINK**: (Player name) It will open your trainer card, with a few stats of your progress.
 
-(foto)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/trainer card.jpg)
 
 As we can see we have our name, trainer ID, money and playtime in minutes.
 
@@ -112,9 +112,9 @@ As we can see we have our name, trainer ID, money and playtime in minutes.
 
 For the combat user interface we have the follwing:
 
-(image)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/ARENA UI.jpg)
 
 First we have both player on top of the screen, with their pokemons. (colored ball = pokemon alive, grey ball = dead pokemon, empty ball = no pokemon)
 On the bottom side of the screen we got the hp bar of each pokemon and their ability (circle) with it’s cooldown.
 
-(image)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/16.jpg)
