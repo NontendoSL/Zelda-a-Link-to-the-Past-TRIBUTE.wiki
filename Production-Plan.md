@@ -100,11 +100,11 @@ How we organize and work
 
  • Lead Artist: In charge of design and concept of videogame art and supervision of it.
 
- • Lead Programmer: In charge of videogame structure, engine creation, 
+ • Lead Programmer: In charge of videogame structure and the engine creation. 
 
  • UI Programmer: In charge of all the UI that videogame needs.
 
- • Project Manager: In charge of the 
+ • Project Manager: In charge of the organitzation and planing of the project.
 
  • QA Tester: Secure that the game is efficient and polished, also identifies some design failures.
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/roles.png)
