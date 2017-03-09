@@ -9,11 +9,18 @@ Like in the Zelda world, in the Pokémon world we will also mantain the original
 [Pokémon Soundtrack](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/tree/master/AUDIO/MUSIC/POKEMON)
 
 PokémonChampionBattle
+
 PokémonElitteFourBattle
+
 PokémonEverGrandeCity
+
 PokémonPokémonCenter
+
 PokémonRedDefeated
+
 PokémonRivalBattle
+
 PokémonVictoryRoad
+
 PokémonWildPokémonBattle
 ## Fx
