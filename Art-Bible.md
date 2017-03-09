@@ -104,16 +104,25 @@ Bombs  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past
 Bow and arrows  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Bow.png)
 
 Sheikah Amulet  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/SheikahAmulet.png)
+
 Green rupee  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GreenRupee.png)
+
 Blue rupee  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/BlueRupee.png)
+
 Red rupee  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/RedRupee.png)
 ## Pokémon World Objects
 Elixirs  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Elixirs.png)
+
 Poke Ball  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokeBall.png)
+
 Pokémon Amulet  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonAmulet.png)
+
 Potions  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Potions.png)
+
 Prison Ball  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PrisonBall.png)
+
 Revive  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Revive.png)
+
 Trainer Card  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/TrainerCard.png)
 # Animations
 The animations of the Zelda world will be the original ones, without changing anything, because we want Link and all the enemies to attack like in the original game. In the pokémon world, with our new combat style we will use animations from Pokémon Mistery Dungeon Red Rescue Team, because they fit really well in our combat style and they are very cohesive with the pokemon sprites.
