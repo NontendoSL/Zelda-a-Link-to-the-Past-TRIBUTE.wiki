@@ -1,12 +1,17 @@
-# [GENERAL CALENDAR OF WORK](https://docs.google.com/spreadsheets/d/1fJu4poHVCXxxXKWohaRr-CCcQjMM-Z9UjeNa9koN3b0/edit?usp=sharing) 
+## [GENERAL CALENDAR OF WORK](https://docs.google.com/spreadsheets/d/1fJu4poHVCXxxXKWohaRr-CCcQjMM-Z9UjeNa9koN3b0/edit?usp=sharing) 
 ***
 
 #INDEX
-- [CONTINGENCY LIST](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#contingency-list)
+ * [CONTINGENCY LIST](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#contingency-list)
 
-- [DEVELOPMENT PLAN](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#development-plan)
+ * [DEVELOPMENT PLAN](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#development-plan)
+    * [Working methodologies](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#working-methodologies)
 
-- [RESOURCES LIST](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#-resources-list)
+    * [Version releases notes](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#version-releases-notes)
+
+    * [Project Releases Schedule](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#project-releases-schedule)
+
+ * [RESOURCES LIST](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#-resources-list)
 
 # CONTINGENCY LIST
 ###**Cases to consider:**          
@@ -54,7 +59,7 @@ _What we do if that happens_ –  Analyze what was the cause of failing and devi
 ***
 
 # DEVELOPMENT PLAN 
-## • Work methodologies 
+## Working methodologies 
 
 How we organize and work
 
@@ -81,16 +86,16 @@ How we organize and work
 
 • [Availability Schedule and Weekly Meetings](https://docs.google.com/spreadsheets/d/1kV26ky3f3SyyBtGu6qbTaMyP2s6t6HZIzQ2tdsesnrE/edit?usp=sharing)
 
-## • Version releases notes
+## Version releases notes
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Version_Releases.png)
 
-## [• Project Releases Schedule](https://drive.google.com/file/d/0Byz2e1uyBbg4TEk3NTNHbFBrWG8/view?usp=sharing)
+## [Project Releases Schedule](https://drive.google.com/file/d/0Byz2e1uyBbg4TEk3NTNHbFBrWG8/view?usp=sharing)
 
 
-## • Resources list
+## Resources list
 
-### •  Roles:
+### Roles:
  • Lead: The team needs to be cohesive, lead has this responsability also he represents the team and helps all roles.
 
  • Lead Artist: In charge of design and concept of videogame art and supervision of it.
@@ -105,7 +110,7 @@ How we organize and work
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/roles.png)
 
 
-### • Software:
+### Software:
 
  • Photoshop: creation and edition of sprites, animations, concepts art. 
 
@@ -116,5 +121,4 @@ How we organize and work
  • Github: management and team communication for files and code.
 
  • Microsoft Office: creation and edition of all documentation needed.
-
 
