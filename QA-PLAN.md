@@ -3,15 +3,24 @@ _“The systematic process of checking to see whether a product or service being
 _developed is meeting specified requirements”._
 
 #INDEX
-[PURPOSE](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#purpose)
-[GLOSSARY](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#glossary)
-[BUG HIERARCHY](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#bug-hierarchy)
-[ORGANIZATION](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#organization)
-[TESTING PROCESS](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#testing-process)
-[PRE-ALPHA](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#pre-alpha)
-[ALPHA](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#alpha)
-[BETA TO GOLD](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#beta-to-gold)
-[FLOW CHART](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#flow-chart)
+[PURPOSE](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#purpose) 
+
+[GLOSSARY](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#glossary)   
+
+[BUG HIERARCHY](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#bug-hierarchy)  
+
+[ORGANIZATION](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#organization)  
+
+[TESTING PROCESS](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#testing-process)  
+
+[PRE-ALPHA](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#pre-alpha)  
+
+[ALPHA](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#alpha)  
+
+[BETA TO GOLD](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#beta-to-gold)  
+
+[FLOW CHART](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#flow-chart)  
+
 
 ##PURPOSE
 
