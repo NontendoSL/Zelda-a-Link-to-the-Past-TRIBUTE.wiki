@@ -25,7 +25,7 @@
 Welcome to Technical Document, the purpose of this document is to have a clear and well-structured code. For this, you will have to follow the style that will be shown below and so any person on the team who does not know or have doubts about how to put a variable, can access this document and resolve the doubt.
 
 ## UML
-Link imatge-> [UML Zelda ](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI%20IMAGES/UML/UML_zelda.png)
+[UML Zelda](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI%20IMAGES/UML/UML_zelda.png)
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI%20IMAGES/UML/UML_zelda.png)
 
 ## Code Style
