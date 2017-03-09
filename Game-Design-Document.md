@@ -24,8 +24,9 @@
  * [Link](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#link)
  * [NPCs](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#npcs)
  * [Pokemon](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#pokemon)
-
-
+* [Items](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#items)
+ * [Zelda Items](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#zelda-items)
+ * [Pokemon items](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#pokemon-items)
 
     
 
@@ -548,6 +549,58 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 * **Ability:**Thunder deals massive electric type damage to the target. It’s likely to miss.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Raikou_T.PNG)
+
+#**Items**
+##Overview
+There will be fourteen objects, eight of which are in the world of Zelda, six of them in the world of Pokémon, and one in the world of Mario. Each item performs a different action, and some of them can not be used in the world they don’t belong to.
+
+##Zelda items
+List of objects that we find in the world of Zelda, where we find them and what they do.
+
+* **Bow and arrows: **We will obtain it in the first chest we find. It will come with fifteen base arrows. To get more arrows we can defeat enemies or break pots.
+
+* **Bombs:** We will find them in the first chess of the Hyrule castle. It will give us 10 bombs which we will use to break some rocks. We can get more defeating enemies and also breaking pots.
+
+* **Heart Container:** It will give us an extra permanent heart in our health bar. We will find several of them during the adventure in certain chests.
+
+* **Sheikah Amulet:** Upon returning from the Pokémon world we appear in the sanctuary of Power and there will be an old man. Talking to him will give us this amulet that is one of the three amulets that open the door of power. It will allow us to Access the final area.
+
+* **Hook shot:** Allows the player to hook on a distant target to move across gaps.
+
+* **Heart Piece:** It restores Link's life.
+
+* **Rupees: Zelda World Coins**
+ * Green: has a value of 1 rupee, 65% of appearance ratio
+ * Blue: has a value of 5 rupees, 30% of appearance ratio
+ * Red: has a value of 20 rupees, 5% of appearance ratio.
+
+##Pokemon items
+List of objects that we find in the Pokémon world, where they are and what they do.
+
+* **Coach card:** This card is given to us by Bruno (protagonist of the emerald Pokemon game), he will serve as a tutorial in pokemon combat and when we defeat him he will give us the card.
+
+* **Pokemon money:** When entering the building of the pokemon league, we will see the store, there we can exchange the rupees for Pokemon. The change is 1 rupee = 160 pokecoins.
+
+* **Pokemon Amulet:** Aura will give it to us when we rescue her from the castle dungeon. It will allow us to enter the Pokemon world.
+
+* **Pokeballs:** Aura gives them to us, with them we can fight in the world of Pokemon. There are three of them and each one contains a pokemon.
+
+* **Prison Ball:** Item that is given to us by Red possessed by Ganon when we defeat him. It is the most important object of the whole game, this ball can capture any enemy inside it. It is designed to get Ganon inside but if the player uses it with a normal enemy he will lose it, but then he will be able to use that pokemon to fight.
+
+* **Revive:** Object that is bought in the store when we exchange the pokecoins, serves to be able to revive a pokémon in combat or outside of the battle. Only restores an amount of HP, about 150 HP. This item costs 300 Pokecoins.
+
+* **Full Restore:** It is bought in the league store. As the name suggests it restores all HP of the Pokemon. In the store costs 1300 pokecoins.
+
+* **Elixir:** It is also bought in the store, this object restores ten points of power of a movement, in our game it will reduce the pokemon skill cooldown for a few seconds. This object costs 400 Pokecoins.
+
+
+
+
+
+
+
+
+
 
 
 
