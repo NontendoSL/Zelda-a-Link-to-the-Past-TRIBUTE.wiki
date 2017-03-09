@@ -23,7 +23,7 @@
 * [characters](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Characters)
  * [Link](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#link)
  * [NPCs](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#npcs)
- * [Pokemons](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#pokemons)
+ * [Pokemon](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#pokemon)
 
 
 
@@ -46,7 +46,7 @@ This is going to be a new game where our protagonist Link, will have to save the
 We have been fans of Nintendo since we were little, and that's why we decided to make this new game, to give it a touch of fresh air and to be able to say - "Classics can evolve". We think we can attract players who played it when the Super Nintendo came out, and also new players who want to try the Zelda experience but renewed.
 
 ###Where does the game take place?
-The player is in the world of Zelda where Princess Zelda will be kidnapped. This is a medieval world. As we can see large castles, forests, villages and fantastic and mythological beasts. Later it is taken to another world, in the world of Pokemon, a more futuristic world where the humans coexist with beasts called Pokemons and they use them to fight.
+The player is in the world of Zelda where Princess Zelda will be kidnapped. This is a medieval world. As we can see large castles, forests, villages and fantastic and mythological beasts. Later it is taken to another world, in the world of Pokemon, a more futuristic world where the humans coexist with beasts called Pokemon and they use them to fight.
 
 
 ###What does the player control?
@@ -133,10 +133,10 @@ The world of pokémon will be copied and equal in art, but what is its core game
 * **New combat system**, which has never been seen in the world of pokémon. We expand this idea. Pokémon combat has always been a combat of an RPG game, a turn-based combat based on elections. This type of combat takes into account the levels and statistics of the Pokémon. Now we are going to have a new real time combat system in which the player will be able to handle the pokémon this giving the possibility of dodging, attacking or launching the special ability of the combat and all this in real time.
  * **Special hability:** Each Pokémon will have a skill that when launched will have a time of reuse, for itself the player does not take advantage of that.
  * **Object of combat:** an object that will help in the combat to the player lowering the CD of the abilities. You can only use one per combat phase.
-* **Wild Pokemons,** with whom Link does not know how to use the Pokémon at that moment to defeat them, will have to use his sword and his shield to make them unconscious.
-* **Not all pokemons** will be just a few that will be selected.
+* **Wild Pokemon,** with whom Link does not know how to use the Pokémon at that moment to defeat them, will have to use his sword and his shield to make them unconscious.
+* **Not all pokemon** will be just a few that will be selected.
 * **The Boss of this world** will be Ganon in a body of a trainer Pokémon that has possessed, will be a pokémon combat which was described in the previous section. But it will be harder than normal.
-* **It will be eliminated to be able to capture new Pokemons,** but will be given to the player the possibility to stay of a pokémon of the rival that defeats.
+* **It will be eliminated to be able to capture new Pokemon,** but will be given to the player the possibility to stay of a pokémon of the rival that defeats.
 
 #**THE GAME WORLD**
 ###Overview
@@ -176,7 +176,7 @@ Objects that we can find by zones:
  * As we descend the well that leads to the drain, we will find Link's uncle, who will stop us and give us the shield and the sword.
  * When killing the enemies that we find, they can leave us, a heart, rupees of green color or blue and red less frequently.
  * In the chest we can find the bow.
- * When we talk to Aura, he will give us the amulet of the Pokémon world, and three Poké Balls with their respective pokemons.
+ * When we talk to Aura, he will give us the amulet of the Pokémon world, and three Poké Balls with their respective pokemon.
 
 ###Day and Night
 * In some areas it will be night, others will be day. But in the game you will not see a clear transition in which you see a change of dawn, mid-afternoon or night.
@@ -380,29 +380,175 @@ He sells Pokemon Items in the Pokemon League store. He can also exchange rupees 
 * **Dialog**
 Oh, such rare coins you’ve got here! Let me change them for some of our national coins so you can buy from us.
 
-##Pokemons
+##Pokemon
 
 ###Blaziken
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Blaziken.png)
+
+* **Ability:**Blaze Kick deals fire area damage.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/blazikenT.PNG)
+
 ###Swampert
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Swampert.png)
+
+* **Ability:**Water Gun shots water in high pressure.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/swampertT.PNG)
+
 ###Sceptile
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sceptile.png)
+
+* **Ability:**Leaf Blade uses sharp leaves to attack.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/sceptileT.PNG)
+
 ###Golem
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Golem1.png)
+
+* **Ability:**Wild pokemon that can be found in Victory Road. He doesn’t have any special ability.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/golemT.PNG)
+
 ###Geodude
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Geodude1.png)
+
+* **Ability:**Wild pokemon that can be found in Victory Road. He doesn’t have any special ability.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/geodudeT.PNG)
+
 ###Golbat
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Golbat.PNG)
+
+* **Ability:**Wild Pokemon that will be found flying inside Victory Road. No special ability whatsoever.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GolbatT.PNG)
+
 ###Crawdaunt
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Crawdaunt.png)
+
+* **Ability:**Ability: Crabhammer uses his claws to deal massive water damage.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/CrawdawntT.PNG)
+
 ###Absol
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Absol.PNG)
+
+* **Ability:**Shadow Claw uses his claws to deal dark type damage.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/AbsolT.PNG)
+
 ###Shiftry
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Shiftry.png)
+
+* **Ability:**Recover allows its user to gain back 50% of his health. It has a high cooldown.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Shiftry.png)
+
 ###Dusclops
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dusclops.PNG)
+
+* **Ability:**Shadow punch uses the users fist to deal ghost type damage.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/DusclopsT.PNG)
+
 ###Banette
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Banette.PNG)
+
+* **Ability:**Shadow Ball launches a ghost energy ball to its opponent.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/BanetteT.PNG)
+
 ###sableye
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sableye.PNG)
+
+* **Ability:**Double Team creates a fake image of its user to serve as a taunt.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/SableyeT.PNG)
+
 ###Sealeo
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sealeo.png)
+
+* **Ability:**Iron Defense allows its user to increase their defensive stats.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Red2.png)
+
 ###Walrein
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Walrein.PNG)
+
+* **Ability:**Ice Fang uses its fangs to deal ice type damage.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/WalreinT.PNG)
+
 ###Glalie
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Glalie.PNG)
+
+* **Ability:**Ice Beam shots a line of ice in front of its user.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GlalieT.PNG)
+
 ###Salamence
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Salamance.png)
+
+* **Ability:**Dragon Breath throws a strong dragon type beam to the target.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/SalamenceT.PNG)
+
 ###Flygon
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Flygon.PNG)
+
+* **Ability:**Earthquake deals massive ground damage in area.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/FlygonT.PNG)
+
 ###Altaria
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Altaria.PNG)
+
+* **Ability:**Dragon Dance settles a short animation that increases its user speed and attack.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/AltariaT.PNG)
+
 ###Mewtwo
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Mewtwo.PNG)
+
+* **Ability:**Psychic shots a mental wave at its target that deals psychic damage.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/MewtwoT.PNG)
+
 ###Groudon
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Groudon.PNG
+
+* **Ability:**Fire Blast deals massive fire type damage to the target.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GroudonT.PNG)
+
 ###Raikou
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Raikou.PNG)
+
+* **Ability:**Thunder deals massive electric type damage to the target. It’s likely to miss.
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/RaikouT.PNG)
+
 
 
 
