@@ -8,6 +8,7 @@
 [Color](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#color)
 
 [Characters](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#characters)
+[The Legend of Zelda World:](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible##the-legend-of-zelda-world:)
 
 [World and environment](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#world-and-environment)
 
