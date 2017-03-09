@@ -23,7 +23,7 @@
 * [characters](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Characters)
  * [Link](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#link)
  * [NPCs](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#npcs)
- * [Pokemon](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#pokemon)
+ * [Pokemons](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#pokemons)
 
 
 
@@ -380,7 +380,7 @@ He sells Pokemon Items in the Pokemon League store. He can also exchange rupees 
 * **Dialog**
 Oh, such rare coins you’ve got here! Let me change them for some of our national coins so you can buy from us.
 
-##Pokemon
+##Pokemons
 
 ###Blaziken
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Blaziken.png)
@@ -423,7 +423,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ###Golbat
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Golbat.PNG)
+
 
 * **Ability:**Wild Pokemon that will be found flying inside Victory Road. No special ability whatsoever.
 
