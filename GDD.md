@@ -87,7 +87,7 @@ The player is in the world of Zelda where Princess Zelda will be kidnapped. This
 
 
 ###What does the player control?
-You'll put yourself in the hands of a young man who has never had a sword, but who has been chosen to rescue Princess Zelda from Ganon's hands. You will have to go through great challenges in a whole new world that Link is not used to be in.
+The player will use a joypad to controll the main character. The specific layout isn't stablished yet. We will set it at its time.
 
 ###How many characters can I control?
 You'll use Link, and then you can use fellow Pokémon to fight in the pokemon world.
@@ -306,7 +306,7 @@ She’s a member of the Hyrule royal family and the mortal incarnation of the Hy
 * **Dialog**
 _Link, I’m going out for a bit, but there’s no need for you to worry. I’ll be back by morning, but I don’t want you leaving the house until then…_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda.jpg)
 
 
 ###Links's uncle
@@ -328,7 +328,68 @@ _Hi, Link. I’ve been waiting for you. Take this amulet. Use them both to open 
 Alternative form of Ganondorf. The King of Evil, main game antagonist. He’s got the Triforce of Power, magic powers and a huge physical strength. He kidnaps princess Zelda, forcing Link to start the adventure though Pokemon and Zelda worlds to rescue her.
 
 * **Dialog**
-I never imagined a boy like you could give me so much trouble. But I will never give you Zelda back. I will destroy you and make my wish to conquer both Zelda and Pokemon worlds come true without delay!
+_I never imagined a boy like you could give me so much trouble. But I will never give you Zelda back. I will destroy you and make my wish to conquer both Zelda and Pokemon worlds come true without delay!_
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Ganon.png)
+
+
+###Elite Knight
+High trained knights. They are called to the arms when Hyrule is in trouble. They wear a golden armor resembling the triforce colors. They carry a huge shield. Their main objective is to protect Hyrule castle from intruders. They’re located before places which the protagonist isn’t able to access, serving as a wall.
+
+* **Dialog**
+_Keep out! Only Hyrule army allowed._
+
+###Knight
+Melee warriors that defend Hyrule Castle from intruders. They attack every moving thing that comes too close to the castle. They’re so aggressive. They can be found in the castle and all its surroundings. 
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/knight.PNG)
+
+###Ball & Chain Trooper
+Heavily armored soldier with a spiked ball attached to a chain. He attacks by swinging his weapon around, causing several damage. He is the dungeon defender in Hyrule Castle that supposedly contains princess Zelda. 
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/chain and ball.PNG)
+
+###May
+She’s the daughter of a well-known Pokemon researcher. She’s the Pokemon World Priest. She will teleport us to the Pokemon World where the real adventure will take place. She will also give us the Pokemon Amulet. She will also bring us back to Zelda world before the final battle. She will be trapped in the castle dungeon at first.
+
+* **Dialog**
+_Finally, someone gets me out of my cage! I’ve been trapped for days in here. Ganon wants the Triforce to bring darkness into the worlds. Link, we need you to save us all! Take these 3 Pokeballs. They contain 3 Pokemon that will help you in the Pokemon World. Good luck_
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Aura.png)
+
+###Sidney
+First member of the Elite Four, specialized in Dark type Pokemon. He has to test every trainer that aims to beat the Pokemon League. He’s located in the first floor of the Pokemon League.
+
+* **Dialog**
+_Oh my god, what are these horrible clothes! Where did you pop out from?_
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sixto.png)
+
+###Phoebe
+Second member of the Elite Four, specialized in Ghost type Pokemon. She has to test every trainer that aims to beat the Pokemon League. She’s located in the second floor of the Pokemon League.
+
+* **Dialog**
+_I was born in Alola but I moved to Hoenn a while ago. Still, I’m very synchronized with my Pokemon!_
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Fatima.png)
+
+###Glacia
+Third member of the Elite Four, specialized in Ice Pokemon. She has to test every trainer that aims to beat the Pokemon League. She’s located in the third floor of the Pokemon League building
+
+* **Dialog**
+_I’m going to freeze you with my moves!_
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Glacia.png)
+
+###Drake
+Fourth and last member of the Elite Four. Old man with a lot of experience in battling. He has to challenge every trainer that aims to beat the Pokemon League. He’s located in the fourth plant of the Pokemon League building.
+* **Dialog**
+_Show me what you’ve got, kid in green clothes! This battle will make the world tremble!_
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dracon.png)
+
+
+
 
 
 
