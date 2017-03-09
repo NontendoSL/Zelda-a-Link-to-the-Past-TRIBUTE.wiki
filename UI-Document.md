@@ -24,7 +24,7 @@ When the player is holding a saved game in the pokemon world, it will appear the
 
 Diagram flow-chart:
 
-(foto)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/Untitled Diagram (1).png)
 
 
 ## INGAME ZELDA UI
