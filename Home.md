@@ -21,6 +21,8 @@ The story is divided into four diferent parts:
  **5) THE FINAL FIGHT:** Link has become one of the greatest Pokémon trainers, but now he has to afford the biggest obstacle in the Pyramide of the Power, the final boss Ganon...
 
 ##OUR TEAM##
+![](https://pbs.twimg.com/media/C5RTeB7XAAQLQ2x.jpg)
+
 
 Team Lead: [Jordi Oña](https://github.com/Jordior97)
 
