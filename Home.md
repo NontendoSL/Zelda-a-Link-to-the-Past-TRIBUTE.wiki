@@ -47,7 +47,7 @@ The story is divided into four diferent parts:
 + [Audio Bible](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/Audio-Bible)
 + [Art Bible](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible)
 + [Tech Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/Technical-Document)
-+ [QA Plan](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/QA-Plan)
++ [QA Plan](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan)
 + [Production Plan](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan)
 
 
