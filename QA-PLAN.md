@@ -1,10 +1,19 @@
 _“The systematic process of checking to see whether a product or service being_
 
 _developed is meeting specified requirements”._
-   
 
+#INDEX
+[PURPOSE](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#purpose)
+[GLOSSARY](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#glossary)
+[BUG HIERARCHY](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#bug-hierarchy)
+[ORGANIZATION](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#organization)
+[TESTING PROCESS](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#testing-process)
+[PRE-ALPHA](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#pre-alpha)
+[ALPHA](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#alpha)
+[BETA TO GOLD](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#beta-to-gold)
+[FLOW CHART](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/QA-Plan#flow-chart)
 
-###Purpose
+##PURPOSE
 
 The main goal in our QA department will be to make sure that our game meets certain
 
@@ -12,7 +21,7 @@ standards in order for it to be considered a decent quality game when the gold i
    
 
 
-###Glossary
+##GLOSSARY
 
 We will use certain abbreviations or specific vocabulary in order to economize the
 
@@ -20,7 +29,7 @@ communication. Ex: Bug, sprite, NPC, rattata, charmeleon, dragonite (bug categor
    
 
 
-###Bug hierarchy
+##BUG HIERARCHY
    
 
 
@@ -43,7 +52,7 @@ progression. Ex: Game crash, softlock, etc.
 
 
 
-###Organization
+##ORGANIZATION
 
 Our QA manager will be Albert Llopart. We will set our goals and standards so we can manage
 
@@ -54,7 +63,7 @@ under Albert’s guidance.
    
 
 
-###Testing process
+##TESTING PROCESS
 
 The basic workflow will consist on testing, finding and reporting new issues. When finding an
 
@@ -70,9 +79,9 @@ The fixes of each bug will be implemented in the new build and the testers will 
 
 been successfully corrected. Then the process will start over again.   
 
-##Workflow
+#WORKFLOW
 
-###Pre-Alpha
+##PRE-ALPHA
 
 Our pre-alpha testing will be a lot UI oriented since it needs to be completed before the alpha
 
@@ -80,7 +89,7 @@ version of the game. Also we’ll make sure that every mechanic / feature added 
 
 as possible.
 
-###Alpha
+##ALPHA
 
 Before the alpha release we’ll make sure that every mechanic and feature is correctly
 
@@ -94,7 +103,7 @@ functionalities, so we will focus on making sure that everything we need is impl
 
 is solid.
 
-###Beta to Gold
+##BETA TO GOLD
 
 This will be our polish period, so testing won’t be so specific or mechanic oriented. We will
 
@@ -104,6 +113,6 @@ to be fixed before final release. It will be all about polish and details. Again
 
 release we will stablish a QA period to make sure our goals are accomplished.
 
-###Flow chart
+##FLOW CHART
 
  ![](http://i.imgur.com/LpZsKLw.png)
