@@ -19,7 +19,7 @@
  * [Gameplay](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#gameplay)
 * [THE GAME WORLD](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#the-game-world)
  * [Zelda World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#zelda-World)
- * [Pokemon World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#pokemon-World)
+ * [Pokemon World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#pokemon-world)
 * [CHARACTERS](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#characters)
  * [Link](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#link)
  * [NPCs](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#npcs)
