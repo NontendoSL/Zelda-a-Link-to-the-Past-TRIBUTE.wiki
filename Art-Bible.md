@@ -1,9 +1,11 @@
 # References
 Our art is based on the original art from Pokémon Emerald and The Legend of Zelda a Link to the Past. A part of Pokémon Emerald and The Legend of Zelda a Link to the Past, we have only been referenced by other game, Pokémon Mistery Dungeon Red Rescue Team. The pokemon pixel art is from Pokémon Mistery Dungeon Red Rescue Team, a game which pokémon art we think that fits very smoothly in Pokémon Emerald scenarios.![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/MisteryDungeonExample.png)
+
 _Pokémon Mistery Dungeon Red Rescue Team_
 # Style
 The art style in our game will be exactly like the original ones, pixel art. We will maintain the style in order to mantain the essence of the original games.
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaExample.png)_The Legend of Zelda a Link to the Past_![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/EmeraldExample.png)_Pokémon Emerald_
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaExample.png)
+_The Legend of Zelda a Link to the Past_![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/EmeraldExample.png)_Pokémon Emerald_
 # Characters
 ## The Legend of Zelda World:
 In the Legend of Zelda world, all characters will maintain the original art from The Legend of Zelda a Link to the past. We will maintain the art, because our game and its narrative is based in the change of world and our objective is that the player feels and sees everything perfectly cohesive and familiar, so we will not change the original The Legend of Zelda art to maintain this effect. That means that the color, the size, the clothing, etc… will be maintained.
