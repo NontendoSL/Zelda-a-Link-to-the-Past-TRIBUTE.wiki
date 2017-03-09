@@ -19,12 +19,72 @@ Build Delivery Method
 ## UML
 
 ## Code Style
-`
-void Test_Wiki()
+```cpp
+bool Function_Test();
+```
+and the...
+```cpp
+bool Function_Test()
 {
-
+    return true;
 }
-`
+```
+
+Declaraciones
+
+```cpp
+bool canBlit;
+```
+
+All defines and enums (deben ser) mayus
+
+```cpp
+#define TEST_STYLE
+//with enum if es muy largo ponerdo como la segunda opcion.
+enum Direction{1,2,3,4};
+enum Direction_v2
+{... 100, 101,
+102, 103, 104,
+105,106, ...};
+
+
+```
+
+```cpp
+class Collider* collision_enemy;
+```
+
+Struct of .h
+```cpp
+class TestCodeStyle
+{
+public:
+    //Load all info before the frist frame
+    bool Start();
+
+    //if the player dead, this function will make that he return to home
+    void Player_Respawn();
+
+private:
+    //With this, the link will can Move
+    void Move_player();
+
+public:
+    iPoint position;
+    std::list<Item*> bag;
+    Direction direction;
+
+    uint hp;
+
+private:
+    uint speed;
+    bool canAttackM
+
+};
+```
+
+
+
 
 ## Target Hardware
 
@@ -32,6 +92,7 @@ Our game need a Pc 32Bits and at least Windows XP
 
 ## Performance Bugdgets
 
+Brofiler
 ## Branching Policy
 
 We only use the branches for testing. All the builds that we get both Alpha and Beta will be the main. Also fixes bugs.
