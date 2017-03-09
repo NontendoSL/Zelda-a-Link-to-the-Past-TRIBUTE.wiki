@@ -81,4 +81,4 @@ _In this images we can see clearly the original Zelda meta UI and it's menu_
 
 _In this images we can see the original menus and meta UI from pokemon, like we said our art UI will be based in this ones_
 # Fonts
-We will use the original fonts from both games, because we want to mantain the game essence, so we won't use or create any other Font. Every font will be used only in it's game.
+We will use the original fonts from both games, because we want to mantain the game essence, so we won't use or create any other Font. Every font will be used only in it's game.![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaFont.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonFont.jpg)In the images we can see both fonts ingame.
