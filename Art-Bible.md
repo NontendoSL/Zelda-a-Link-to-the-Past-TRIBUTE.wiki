@@ -4,7 +4,8 @@
 [Style](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#style)
 
 [Camera](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#camera)
-[C](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible###Link)
+
+[Color](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible###link)
 # References
 Our art is based on the original art from Pokémon Emerald and The Legend of Zelda a Link to the Past. A part of Pokémon Emerald and The Legend of Zelda a Link to the Past, we have only been referenced by other game, Pokémon Mistery Dungeon Red Rescue Team. The pokemon pixel art is from Pokémon Mistery Dungeon Red Rescue Team, a game which pokémon art we think that fits very smoothly in Pokémon Emerald scenarios.![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/MisteryDungeonExample.png)
 
