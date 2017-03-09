@@ -77,7 +77,7 @@ How we organize and work
 
 ## • Version releases notes
 
-![](http://imgur.com/a/3vANS)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Version_Releases.png)
 
 ## • Planing Gantt
 
