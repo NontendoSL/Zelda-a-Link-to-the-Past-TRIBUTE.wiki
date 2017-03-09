@@ -6,7 +6,7 @@ All the music and sounds of the original game are mantained and we are not addin
 # Pokémon World
 Like in the Zelda world, in the Pokémon world we will also mantain the original soundtrack and fx, because like in The Legend of Zelda, we want the player to feel the essence of the original game. 
 ## Soundtrack
-[Pokémon Soundtrack](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/tree/master/AUDIO/MUSIC/POKEMON)
+[Pokémon Soundtrack:](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/tree/master/AUDIO/MUSIC/POKEMON)
 
 PokémonChampionBattle
 
