@@ -10,7 +10,9 @@ _The Legend of Zelda a Link to the Past_![](https://raw.githubusercontent.com/No
 The camera will also be maintained form the original games. It's a camera that follows the character from above. In our cinematic or narrative moments the camera will be exactly the same. In The Legend of Zelda world, the camera makes a fade when arriving to a limit, but in the Pokémon world this won't happen. It can be seen in the images in the style part the camera of both games.
 # Color
 About the color in the game, we haven't changed any scenario color and art, so the main color palettes are mantained. We have changed some character's color, but we explain it in the character part. Some of the color palettes of scenarios that we are going to use are:![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/LinkHouse.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/LinkHouseColor.png)
+
 _Link's house area_![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonScenarioColor.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/VictoryRoadColor.png)
+
 _Victory Road_
 # Characters
 ## The Legend of Zelda World:
