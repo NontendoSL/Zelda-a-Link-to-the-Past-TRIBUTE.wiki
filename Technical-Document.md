@@ -128,9 +128,7 @@ Time in ms:
     Scene: '2ms'
 ```
 
-**Brofiler**
-
-We will use Brofiler to check the performance of all modules/classes in our game.
+We will use **Brofiler** to check the performance of all modules/classes in our game.
 
 [Web Brofiler](http://brofiler.com/)
 
