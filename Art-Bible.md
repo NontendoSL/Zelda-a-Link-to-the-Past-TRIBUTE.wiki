@@ -3,7 +3,7 @@ Our art is based on the original art from Pokémon Emerald and The Legend of Zel
 
 _Pokémon Mistery Dungeon Red Rescue Team_
 # Style
-The art style in our game will be exactly like the original ones, pixel art. We will maintain the style in order to mantain the essence of the original games.![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaExample.png)
+The art style in our game will be exactly like the original one, pixel art. We will maintain the style in order to mantain the essence of the original games.![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaExample.png)
 
 _The Legend of Zelda a Link to the Past_![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/EmeraldExample.png)_Pokémon Emerald_
 # Camera
