@@ -8,7 +8,7 @@
  * [Color](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#color)
 
  * [Characters](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#characters)
-  * [The Legend of Zelda World:](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#the-legend-of-zelda-world:)
+  * [The Legend of Zelda World:](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#the-legend-of-zelda-world)
 
  * [World and environment](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#world-and-environment)
 
@@ -36,7 +36,7 @@ _Link's house area_![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link
 
 _Victory Road_
 # Characters
-## The Legend of Zelda World:
+## The Legend of Zelda World
 In the Legend of Zelda world, all characters will maintain the original art from The Legend of Zelda a Link to the past. We will maintain the art, because our game and its narrative is based in the change of world and our objective is that the player feels and sees everything perfectly cohesive and familiar, so we will not change the original The Legend of Zelda art to maintain this effect. That means that the color, the size, the clothing, etc… will be maintained.
 ### Link:
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link.png)
@@ -52,7 +52,7 @@ In the Legend of Zelda world, all characters will maintain the original art from
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link'sUncle_.png)
 
 We have only added in the art bible the most important characters from our game, because like we said all the art in all of the characters from this world will be maintained.
-## Pokémon World:
+## Pokémon World
 In the Pokémon world the majority of the characters will maintain the original art from Pokémon Emerald because we want the player to feel that he’s in a strange world and he’s the only element that doesn’t fit in the world. That means that the color style and clothing will be exactly the same. The original style is pixel art, with very few details, so the player can’t see facial expressions.
 ### Elite 4 members:
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sixto.png)Sidney![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sixto_.png)
