@@ -10,6 +10,7 @@
                                                                                                  Thursday,February 16,2017
 #Index
 * [Game Vision](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#game-vision)
+ * [Philosophy](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#philosophy)
 * [Feature Set](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#feature-set)
 * [The Game World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#the-game-world)
 
