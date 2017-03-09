@@ -8,6 +8,10 @@
                                                          Version #1.0
 
                                                                                                  Thursday,February 16,2017
+#Index
+* [Game Vision](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#game-vision)
+* [Feature Set](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#feature-set)
+* [The Game World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#the-game-world)
 
 #Game Vision
 ###Philosophy
@@ -108,7 +112,14 @@ The world of pokémon will be copied and equal in art, but what is its core game
  * **Restore everything.**
  * **Elixir.**
  * **Prision Ball:** A Poke ball that allows to capture anything inside it, will be used in the combat against the final boss, thus facilitating the combat.
+* **New combat system**, which has never been seen in the world of pokémon. We expand this idea. Pokémon combat has always been a combat of an RPG game, a turn-based combat based on elections. This type of combat takes into account the levels and statistics of the Pokémon. Now we are going to have a new real time combat system in which the player will be able to handle the pokémon this giving the possibility of dodging, attacking or launching the special ability of the combat and all this in real time.
+ * **Special hability:** Each Pokémon will have a skill that when launched will have a time of reuse, for itself the player does not take advantage of that.
+ * **Object of combat:** an object that will help in the combat to the player lowering the CD of the abilities. You can only use one per combat phase.
+* **Wild Pokemons,** with whom Link does not know how to use the Pokémon at that moment to defeat them, will have to use his sword and his shield to make them unconscious.
+* **Not all pokemons** will be just a few that will be selected.
+* **The Boss of this world** will be Ganon in a body of a trainer Pokémon that has possessed, will be a pokémon combat which was described in the previous section. But it will be harder than normal.
+* **It will be eliminated to be able to capture new Pokemons,** but will be given to the player the possibility to stay of a pokémon of the rival that defeats.
 
-##The Game World
+#The Game World
 ###Overview
 Formerly it was said that there were two princesses who had the power to travel between worlds. These were entrusted with the mission of protecting the triforce, which was in Zelda world. The triforce is an artifact that grants a wish to whoever owns it, years later one of the princesss disappeared from their world and was taken to another one. It will be Aura of the world of Pokémon. She will call our hero Link, who will go in his quest to save her. She will tell him everything and will have to go find Zelda who has been kidnapped as well. Link will have to travel between the worlds to be able to gather the two amulets of each world and to be able to open the door of Power and enter the throne where the Triforce stands, but there Ganon wil try to obtain its power and conquer all worlds.
