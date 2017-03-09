@@ -44,7 +44,7 @@ What is this game?
 This is going to be a new game where our protagonist Link, will have to save the princess Zelda from the hands of Ganon; ganon also has taken over the wold of pokemon. Link must go through that world by defeating an alternative version of Ganon. Link has to adapt to the fighting and the challenges that will be proposed to him in this world.
 
 ###Why create this game?
-We have been fans of Nintendo since we were little, and that's why we decided to make this new game, to give it a touch of fresh air and to be able to say - "Classics can evolve". We think we can attract players who played it when the Super Nintendo came out, and also new players who want to try the Zelda experience but renewed.
+We have been fans of Nintendo since we were young, and that's why we decided to make this new game, to give it a touch of fresh air and to be able to say - "Classics can evolve". We think we can attract players who played it when the Super Nintendo came out, and also new players who want to try the Zelda experience but renewed.
 
 ###Where does the game take place?
 The player is in the world of Zelda where Princess Zelda will be kidnapped. This is a medieval world. As we can see large castles, forests, villages and fantastic and mythological beasts. Later it is taken to another world, in the world of Pokemon, a more futuristic world where the humans coexist with beasts called Pokemon and they use them to fight.
@@ -96,7 +96,7 @@ The player will not be able to define a difficulty at the beginning of the game,
 
 ###Zelda Gameplay:
 ###Overview
-I will start saying that we will keep Zelda's Core Gameplay, because we do not want to touch it, in the design phase we talked about changes, but in the end we said that we would change the world of Pokémon. Leaving the Zelda in these concepts ... .
+We will start saying that we will keep Zelda's Core Gameplay, because we do not want to touch it, in the design phase we talked about changes, but in the end we said that we would change the world of Pokémon. Leaving the Zelda in these concepts ... .
 
 ###Gameplay
 * **The character's movement** form will be the same as that of The Legend of Zelda: a Link to the past.
@@ -104,8 +104,8 @@ I will start saying that we will keep Zelda's Core Gameplay, because we do not w
 * **The maps and dungeons** will have more or less. I say more or less because they will be shortened to meet the gameplay time. Equal to those of The Legend of Zelda: a Link to the past.
 * **The final Boss will be modified,** making a new Final Boss which will give a new gameplay, but we will keep the original art of the boss there will be no change, the final boss will be the most important villain in the world of Zelda "Ganon":
 * **The boss will have three phases**, in which he will have a different gameplay, the player will have to adapt. Now we will explain each phase.
- * **First phase:** He will be a boss to mele, a slow phase, but his weapon will produce shockwaves, causing him to have  much reach and to make the player not to be frustrated.
- * **Second stage:** The boss will enter a shield that will protect him from the blows, and invoke enemies that the player will have to kill them in waves. In each wave the number of enemies will increase.
+ * **First phase:** He will be a melee boss, a slow phase, but his weapon will produce shockwaves, causing him to have  much reach and to make the player not to be frustrated.
+ * **Second stage:** The boss will enter in a shield that will protect him from the blows, and invoke enemies that the player will have to kill them in waves. In each wave the number of enemies will increase.
  * **Third stage:** The boss will be in "RAGE" mode and the boss will start a combat from a distance, the battle will become more frantic. The player must dodge the projectiles and go with the arrows.
  * **Defeat the boss,** the boss can be defeated in two ways by blows with the bow or the sword, or if they weaken him enough the player will have the possibility of throwing him a "Prison ball", which can capture him and lock him forever in her Ending the match.
 * **Combat system** like The Legend of Zelda: a Link to the past. No new changes will be added.
@@ -127,7 +127,7 @@ The world of pokémon will be copied and equal in art, but what is its core game
  * **Hook:** We have added this object, because it gives us the gameplay of the distance combat, and with the player can choose or fight melee, or distance.
  * **Heart compartment:**  It will make the gameplay for the player easier because when it gets all the compartments, it will have more life and will be able to take more to the enemies doing that it can survive more.
  * **Objects for the combat pokémon:** these objects will be bought with the pokemonedas that we will exchange them with the rupias obtained in the world of Zelda. They will heal the Pokémon outside of combat and others will be used in the midst of combat. ("Objects are explained in the Objects section").
- * **revive.**
+ * **Revive.**
  * **Restore everything.**
  * **Elixir.**
  * **Prision Ball:** A Poke ball that allows to capture anything inside it, will be used in the combat against the final boss, thus facilitating the combat.
