@@ -23,6 +23,7 @@ We have 3 slots for savegames, indicating the nickname and lives of the player, 
 When the player is holding a saved game in the pokemon world, it will appear the pokemons in your bag and a cloud filter, instead of the hp hearts.`
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/13.jpg)
+
 Diagram flow-chart:
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/Untitled Diagram (1).png)
@@ -58,6 +59,8 @@ Till here, the interface is just HUD, once the player press start, the ingame me
 Diagram flow-chart:
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/15.jpg)
+
+##POKEMON WORLD UI
 
 Once we move to the pokemon world, the hud will remain the same as in zelda world, but the gems will appear grey (they don’t have any value in that world), while we remain on the Victory Road (once we go out, the UI will change).
 
