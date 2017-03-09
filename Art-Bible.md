@@ -11,7 +11,7 @@
   * [The Legend of Zelda World Character](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#the-legend-of-zelda-world-characters)
   * [Pokémon World Characters](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#pokémon-world-characters)
 
- * [WORLD & ENVIRONMENTS](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#world-&-environment)
+ * [WORLD & ENVIRONMENT](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#world-and-environment)
 
  * [OBJECTS](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#objects)
   * [The Legend of Zelda World Objects](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#the-legend-of-zelda-world-objects)
