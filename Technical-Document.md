@@ -19,6 +19,7 @@
 * [BUILD DELIVERY METHOD](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#build-delivery-method)
 
 
+
 ## INTRODUCTION
 The purpose of this document is to have a  CLEAR and WELL-STRUCTURED code. For this, we will follow the style shown below and so any team member (who doesn't know/doubt about how to organize code) can access this document and resolve the doubts.
 
