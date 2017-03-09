@@ -21,7 +21,7 @@ We will keep the same menu as the original *Zelda: a Link to the Past*
 
 We have 3 slots for savegames, indicating the nickname and lives of the player, and we have aswell the option of erasing or copy a savegame.
 When the player is holding a saved game in the pokemon world, it will appear the pokemons in your bag and a cloud filter, instead of the hp hearts.
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/13.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/13.jpg)
 Diagram flow-chart:
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/UI/Untitled Diagram (1).png)
