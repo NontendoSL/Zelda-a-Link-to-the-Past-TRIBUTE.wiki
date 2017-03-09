@@ -73,3 +73,16 @@ PokémonVictoryRoad
 
 PokémonWildPokémonBattle
 ## Pokémon Fx
+[Pokémon Fx:](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/tree/master/AUDIO/FX/POKEMON)
+
+AttackDebuff
+
+CooldownReduction
+
+DefenseBuff
+
+Heal
+
+NormalAttack
+
+...
