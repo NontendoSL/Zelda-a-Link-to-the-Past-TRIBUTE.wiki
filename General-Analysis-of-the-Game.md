@@ -11,6 +11,12 @@ To develop our original idea, we have been inspired by the *Kingdowm Hearts* fra
 The essence of this idea is that we all love crossovers, and we all want to see how some characters of a recognized franchise will interact with some others from different franchises. Also, in the actual video games industry, pixel art technique is widely used (like in our game) and some indie studios have made their way among the big companies with games of this style: Enter the Gungeon, The Binding of Isaac, etc. So, we think that these key facts that we implement in *The Legend of Zelda: a link to Pokémon World* will bring "a breath of fresh air" to both franchises.
 
 ##TECHNICAL PROFILE
+### Requeriments
+- [Look in Tech Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#target-hardware)
+### Resolution
+- The original resolution is 256x224 pixels, But in our game it will be 512x448 with scale x2.
+### FPS
+- [Look in Tech Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#performance-bugdgets)
 
 
 ##The Original: A Link to the Past
