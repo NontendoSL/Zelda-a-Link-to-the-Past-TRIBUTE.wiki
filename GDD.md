@@ -1,3 +1,14 @@
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/NONtendo.png)
+                               
+                                 Design Document for: The Legend of Zelda: A Link Pokemon World
+
+                                                   “Open the gates of fun”™
+
+                                            All work Copyright© 2017  NontendoSL
+                                                         Version #1.0
+
+                                                                                                 Thursday,February 16,2017
+
 #Game Vision
 ###Philosophy
 This is not a copy of the actual The Legend Of Zelda: a Link to the Past, since what we want to do is a new story and a game proposal. We would like to get a crossover of the Nintendo worlds as it is something which could be very interesting for fans of this saga and Nintendo overall. It is an ambitious project and may be full of difficulties but we will manage to do it as solid as possible.
@@ -28,9 +39,12 @@ Your main mission is to rescue Princess Zelda, and restore the balance between d
 ###What's different?
 There’s no such thing like a mixup between Zelda and Pokemon. It’ll be an amazing experience for everyone, especially for those Nintendo fans out there.
 
-##Feature Set
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda_PokemonWorld.png)
+                               
 
-###General Features
+#Feature Set
+
+##General Features
 We will have two worlds:
 The world of Zelda
 The world of Pokémon
@@ -38,19 +52,62 @@ Link, brave hero dressed in green
 2D graphics
 32-bit Color
 
-###History Features
+##History Features
 New narrative
 Two world with two stories in them that unite in a final outcome
 The NPCs of each world will tell us about the story
 
-###Game Pilars
+##Game Pilars
 * **JOURNEY THROUGH WORLDS:** it’s a crossover where we gather the best of Zelda and Pokémon worlds in a frenetic adventure protagonized by Link.
 * **REACTION:** a dynamic game where the player skills and reflexes (timing, position...) are rewarded.
 * **SIMPLE & APPROACHABLE:** simple and well implemented mechanics (move, attack, interact) to make the player feel comfortable.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Game-pillars.png)
 
+##Gameplay
+###Overview
+We will divide the Gameplay in each world, because in each there will be a different gameplay. The game pilars of our game are explained in the previous section.
+
+###Difficulty
+The player will not be able to define a difficulty at the beginning of the game, the catching or exploring but he'll find some objects that are optional that will make the player the game easier. If you do not take any of these objects the difficulty curve can increase a lot, but even the player can complete the game.
+
+###Zelda Gameplay:
+###Overview
+I will start saying that we will keep Zelda's Core Gameplay, because we do not want to touch it, in the design phase we talked about changes, but in the end we said that we would change the world of Pokémon. Leaving the Zelda in these concepts ... .
+
 ###Gameplay
+* **The character's movement** form will be the same as that of The Legend of Zelda: a Link to the past.
+* **The camera and the movement** of it will be the same as that of The Legend of Zelda: a Link to the past.
+* **The maps and dungeons** will have more or less. I say more or less because they will be shortened to meet the gameplay time. Equal to those of The Legend of Zelda: a Link to the past.
+* **The final Boss will be modified,** making a new Final Boss which will give a new gameplay, but we will keep the original art of the boss there will be no change, the final boss will be the most important villain in the world of Zelda "Ganon":
+* **The boss will have three phases**, in which he will have a different gameplay, the player will have to adapt. Now we will explain each phase.
+ * **First phase:** He will be a boss to mele, a slow phase, but his weapon will produce shockwaves, causing him to have  much reach and to make the player not to be frustrated.
+ * **Second stage:** The boss will enter a shield that will protect him from the blows, and invoke enemies that the player will have to kill them in waves. In each wave the number of enemies will increase.
+ * **Third stage:** The boss will be in "RAGE" mode and the boss will start a combat from a distance, the battle will become more frantic. The player must dodge the projectiles and go with the arrows.
+ * **Defeat the boss,** the boss can be defeated in two ways by blows with the bow or the sword, or if they weaken him enough the player will have the possibility of throwing him a "Prison ball", which can capture him and lock him forever in her Ending the match.
+* **Combat system** like The Legend of Zelda: a Link to the past. No new changes will be added.
+* **In the world of Zelda we find some items** that will serve us both in this world as in the Pokémon, in the end in the world of Zelda we find these objects.
+ * **Shield and Sword:** These objects are mandatory in a Zelda, as it gives us the core gameplay, the shield being the first to not block, and the sword will only hit and will do nothing more.
+ * **Bow:** We added this object, because it gives us the gameplay of the distance combat, and with the player can choose or fight melee, or distance.
+ * **Rupees:** Thanks to them the player can buy objects, but not in the world of Zelda if not the world of Pokémon. Which we can exchange rupees for PokeMonedas to be able to buy objects. These objects will help in Pokémon combat.
+
+###Pokemon Gameplay:
+###Overview
+The world of pokémon will be copied and equal in art, but what is its core gameplay will be completely modified, giving a new combat system, a new way of solving the puzzles of the routes. We will give a touch of fresh air to the world of Pokémon.
+
+###Gameplay
+* **The character's movement** form will be the same as that of The Legend of Zelda: a Link to the past.
+* **The camera and the movement** of it will be the same as that of The Legend of Zelda: a Link to the past. Although Pokémon has practically the same vision of the camera, but the movement of it is different, we will use the one of the Zelda to facilitate the player not to have to adapt to a new movement of the same one.
+* **The maps and dungeons** will be the same as those of Emerald Pokémon, we will not make new routes, nor will new cities keep them. This decision is not to overload work to the section of art and programming, allowing to close this world and the previous one. Things will be changed so they can use objects from Zelda's world on them.
+* **In the world of Pokémon we find some items** that will serve us so much in this world.
+ * **Bombs:** These objects are mandatory in a Zelda, as it gives us the core gameplay, the shield being the first to not block, and the sword will only hit and will do nothing more.
+ * **Hook:** We have added this object, because it gives us the gameplay of the distance combat, and with the player can choose or fight melee, or distance.
+ * **Heart compartment:**  It will make the gameplay for the player easier because when it gets all the compartments, it will have more life and will be able to take more to the enemies doing that it can survive more.
+ * **Objects for the combat pokémon:** these objects will be bought with the pokemonedas that we will exchange them with the rupias obtained in the world of Zelda. They will heal the Pokémon outside of combat and others will be used in the midst of combat. ("Objects are explained in the Objects section").
+ * **revive.**
+ * **Restore everything.**
+ * **Elixir.**
+ * **Prision Ball:** A Poke ball that allows to capture anything inside it, will be used in the combat against the final boss, thus facilitating the combat.
 
 ##The Game World
 ###Overview
