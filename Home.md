@@ -8,7 +8,7 @@ This game is a tribute of the original game *The Legend of Zelda: a Link to the 
 ##ABOUT THE GAME##
 We have taken the essence of this game and added our personal touch: an amazing journey to the Pokémon World. Link will become the best Pokémon trainer after fighting against some of them with his sword on his hand. Ganon has rapped the princess Zelda and you will have to do this travel to rescue him. 
 
-The story is divided into four diferent parts:
+The story is divided into FIVE DIFFERENT PARTS:
 
  **1) THE INTRODUCTION:** Link has to go to the Hyrule Castle to attend the princess distress call.
 
@@ -23,20 +23,15 @@ The story is divided into four diferent parts:
 ##OUR TEAM##
 ![](https://pbs.twimg.com/media/C5RTeB7XAAQLQ2x.jpg)
 
-
-**Team Lead:** [Jordi Oña](https://github.com/Jordior97)
-
-**Project Manager:** [Yabel Rodríguez](https://github.com/mickadoos)
-
-**Art:** [Sergio Alvarez](https://github.com/Sergio111)
-
-**Code:** [Elliot Jimenez](https://github.com/elliotjb)
-
-**QA:** [Albert Llopart](https://github.com/albertllopart)
-
-**Game Design:** [Sergio Saez](https://github.com/dreedcon)
-
-**UI:** [Marc Fabián](https://github.com/xDragan)
+| ROLE | TEAM MEMBER 
+|---|---
+| Team Lead | [Jordi Oña](https://github.com/Jordior97)
+| Project Manager | [Yabel Rodríguez](https://github.com/mickadoos)
+| Art | [Sergio Alvarez](https://github.com/Sergio111)
+| Code | [Elliot Jimenez](https://github.com/elliotjb)   
+| QA | [Albert Llopart](https://github.com/albertllopart)       
+| Game Design | [Sergio Saez](https://github.com/dreedcon) 
+| UI | [Marc Fabián](https://github.com/xDragan)
 
 ##INDEX##
 
