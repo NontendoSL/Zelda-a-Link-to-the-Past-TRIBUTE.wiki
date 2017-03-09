@@ -7,6 +7,8 @@
   * [Pokémon Fx](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#pokémon-fx)
 
 # THE LEGEND OF ZELDA WORLD
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaMusic.jpg)
+
 All the music and sounds of the original game are mantained and we are not adding any new ones. We have decided to mantain the soundtrack because we want to preserve the true essence of the game, and we think that the best way is to mantain the soundtrack and original Fx.
 ## The Legend of Zelda Soundtrack
 [Zelda Soundtrack:](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/tree/master/AUDIO/MUSIC/ZELDA)
