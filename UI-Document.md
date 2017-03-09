@@ -53,6 +53,61 @@ Till here, the interface is just HUD, once the player press start, the ingame me
 
 (foto)
 
+Diagram flow-chart:
+
 (foto)
 
+Once we move to the pokemon world, the hud will remain the same as in zelda world, but the gems will appear grey (they don’t have any value in that world), while we remain on the Victory Road (once we go out, the UI will change).
+
+(foto)
+
+We will keep the UI element of pokemon that shows up every time you change your location (entering the victory road, pokemon centre, etc).
+
+(foto)
+
+
+We will keep some elements of Pokémon Emerald, with some additions and tweaks to adapt it to player necessities.
+
+(foto)
+
+Dialogue text remains the same as in pokemon, and while link is exploring, the unique element we will have in the ui is the pokemons link has on the left side of the screen.
+
+(foto)
+
+Pressing SELECT will give the player the option to see pokemons health bar and reorder them without opening any menu (Usefull between battles).
+
+Pressing START will open the menu, that is the same style and functionality as the pokemon emerald one, at the right part of the screen.
+
+(foto)
+
+- POKÉMON: Will open the pokémon menu, also the same as in pokemon emerald:
+
+(foto)
+
+We can only have 3 pokemons in our combat system, that will be the three first ones in your pokemon inventory (order matters) that’s why the other three pokemons that will not enter into the battlefield appear with a green bar.
+
+We don’t have leveling system in our pokemons so instead of showing that to the player we put the type of the pokemon (types counters one to others).
+
+We show aswell the hp bar, the name of the pokemon and its gender.
+
+-> If we click one pokémon only two options appear, MOVE and GIVE ITEM, with the first one we change the order of the pokemons and with the second one we open the objects inventory that we will see now.
+
+-	**BAG**: It opens our bag that contains all the items we have (only the pokemon ones) as shown here: 
+
+(foto)
+
+We show all the items on a list, with its ammount, sprite and description of the use.
+'Provisional background sprite'.
+
+-	**LINK**: (Player name) It will open your trainer card, with a few stats of your progress.
+
+(foto)
+
+As we can see we have our name, trainer ID, money and playtime in minutes.
+
+-	**SAVE**: Saves current game state.
+-	**LOAD**: Moves you to Game Selector where you can choose a savegame to load.
+-	**QUIT**: Quits game.
+
+For the combat user interface we have the follwing:
 
