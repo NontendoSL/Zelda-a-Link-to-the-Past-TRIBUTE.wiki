@@ -113,7 +113,21 @@ private:
 
 ## Target Hardware
 
-Our game need a Pc 32Bits and at least Windows 7
+Our game need a Pc 32Bits and at least Windows 7.
+
+| Requirements        |       dd     
+| ---|---| 
+| CPU      | (not yet)  
+| Video Card | Integret
+| Sound Card | yes     
+| RAM | 150 MB        
+| Free Disk Space | 200 MB        
+
+
+CPU: 
+
+RAM: 150 MB
+Free Disk Space:
 
 ## Performance Bugdgets
 
