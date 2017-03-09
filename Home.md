@@ -6,7 +6,7 @@ This game is a tribute of the original game *The Legend of Zelda: a Link to the 
 
 
 ##ABOUT THE GAME##
-We have taken the essence of *A Link to the Past* and added our personal touch: an amazing journey to the Pokémon World. Link will become the best Pokémon trainer after fighting against some of them with his sword on his hand. Ganon has rapped the princess Zelda and you will have to do this travel to rescue him. 
+We have taken the essence of *Zelda: a Link to the Past* and added our personal touch: an amazing journey to the Pokémon World. Link will become the best Pokémon trainer after fighting against some of them with his sword on his hand. Ganon has rapped the princess Zelda and you will have to do this travel to rescue him. 
 
 The story is divided into FIVE DIFFERENT PARTS:
 
