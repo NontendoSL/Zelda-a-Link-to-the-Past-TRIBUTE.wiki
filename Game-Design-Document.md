@@ -552,7 +552,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 #**Items**
 ##Overview
-There will be fourteen objects, eight of which are in the world of Zelda, six of them in the world of Pokémon, and one in the world of Mario. Each item performs a different action, and some of them can not be used in the world they don’t belong to.
+There will be fourteen objects, eight of which are in the world of Zelda, six of them in the world of Pokémon. Each item performs a different action, and some of them can not be used in the world they don’t belong to.
 
 ##Zelda items
 List of objects that we find in the world of Zelda, where we find them and what they do.
