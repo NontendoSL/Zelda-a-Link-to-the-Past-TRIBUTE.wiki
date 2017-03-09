@@ -8,7 +8,7 @@
                                                          Version #1.0
 
                                                                                                  Thursday,February 16,2017
-#Index
+#**INDEX**
 * [Game Vision](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#game-vision)
  * [Philosophy](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#philosophy)
  * [Common Questions](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Common-Questions)
@@ -27,8 +27,17 @@
     * [Day and Night](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#day-and-night)
     * [Time](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#time)
     * [Zelda Map Design](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#zelda-map-design)
+ * [Pokemon World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Pokemon-World)
+    * [Key Locations ](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#key-locations )
+    * [Travel](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#travel)
+    * [Weather](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#weather)
+    * [Scale](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#scale)
+    * [Objects](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#general-features)
+    * [Day and Night](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#day-and-night)
+    * [Time](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#time)
+    * [Zelda Map Design](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#zelda-map-design)
 
-#Game Vision
+#**GAME VISION**
 ###Philosophy
 This is not a copy of the actual The Legend Of Zelda: a Link to the Past, since what we want to do is a new story and a game proposal. We would like to get a crossover of the Nintendo worlds as it is something which could be very interesting for fans of this saga and Nintendo overall. It is an ambitious project and may be full of difficulties but we will manage to do it as solid as possible.
 
@@ -61,7 +70,7 @@ There’s no such thing like a mixup between Zelda and Pokemon. It’ll be an am
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda_PokemonWorld.png)
                                
 
-#Feature Set
+#**FEATURE SET**
 
 ##General Features
 We will have two worlds:
@@ -135,7 +144,7 @@ The world of pokémon will be copied and equal in art, but what is its core game
 * **The Boss of this world** will be Ganon in a body of a trainer Pokémon that has possessed, will be a pokémon combat which was described in the previous section. But it will be harder than normal.
 * **It will be eliminated to be able to capture new Pokemons,** but will be given to the player the possibility to stay of a pokémon of the rival that defeats.
 
-#The Game World
+#**THE GAME WORLD**
 ###Overview
 Formerly it was said that there were two princesses who had the power to travel between worlds. These were entrusted with the mission of protecting the triforce, which was in Zelda world. The triforce is an artifact that grants a wish to whoever owns it, years later one of the princesss disappeared from their world and was taken to another one. It will be Aura of the world of Pokémon. She will call our hero Link, who will go in his quest to save her. She will tell him everything and will have to go find Zelda who has been kidnapped as well. Link will have to travel between the worlds to be able to gather the two amulets of each world and to be able to open the door of Power and enter the throne where the Triforce stands, but there Ganon wil try to obtain its power and conquer all worlds.
 
@@ -194,3 +203,43 @@ Objects that we can find by zones:
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/FinalCastleRoom.png)
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/FinalBoss.png)
+
+##Pokemon World
+The world of pokémon takes place in a not so distant future, only there are some creatures that are called Pokemon. These are all over the world and there are people who dedicate themselves to studying them and others to fight with them to become the best. Usually children at thirteen years of age leave home to explore and seek adventures. The region of our game is Hoenn. Aura will lead us into this world. She is a very active trainer and keen to explore everything, in addition to being one of the three princesses.
+
+###Key Locations 
+* The first location is Victory Road, which is a cave that puts to the limit the trainers who want to achieve glory. At the exit of this we will find the coach Bruno who will challenge us to a combat and if we win him he will give us a card to be able to participate in the league.
+* The second location is the colossal city, where the building of the Pokémon League is located.
+At the entrance we will have the shop, and the pokémon center
+* First leader of the elite four (Sixto)
+* Second leader of the elite four (Fatima)
+* Third leader of the elite four (Nívea)
+* Elite four Command Leader (Dracon)
+* Final leader that would be a version of Ganon in this world (Red Possessed)
+
+###Travel
+* first: On leaving Victory Road we will find a coach (Bruno) who will explain how to fight in this world, winning him will give us a coach pass, with which we can move to the building of the league, if the player ignores the coach he won’t be able to enter the building.
+* Second: Inside the building we will see two people there waiting, with whom we can talk to, they will tell us tips for the league, in this same room to the right we will have a pokemon center, and on the left a pokemon shop where we can exchange the rupees for pokecoins, with them we can buy items.
+* Third: At the end of a corridor we can access the league, with its first challenge being (Sixto) of the elite four. When we defeat him he will open the door to the next rival (Fatima) of the elite four.
+* Fourth: by defeating the second leader, we’ll get access to our third challenge of the elite four (Nivea).
+* Fifth: When defeating the third leader, the door will be opened to the last leader of the elite four (Dracon), at the end when we defeat him he will open the final door, which will contain the last fight against Red, who will be possessed by Ganon.
+* Sixth: When we defeat the Ganon of this world, he will release an object, which is the prison ball, which can be used to catch anything with it, and the amulet will bring us back to the world of Zelda.
+
+###Weather
+* There will be no change in time, it will always be sunny.
+
+###Scale
+* To give us an idea of ​​the size of the colossal city island plus Victory Street would be about 51 km², it would be like the actual size of a medium island.
+
+###Objects
+Objects that we can find by zones:
+* Zone 1: exit of Victory Road.
+* The first coach we see, if we talk to him he will explain the combat rules and will challenge us, when defeating him he will give us the coach card, to participate in the Pokémon league.
+* Inside of the building of the league there will be a store where we can buy items and a Pokemon center where we can heal back our pokemon.
+* Defeating Ganon from this world will give us the Prison Ball.
+
+###Time
+* There will be no time in the game.
+
+###Pokemon Map Design
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/VictoryRoad123.png)
