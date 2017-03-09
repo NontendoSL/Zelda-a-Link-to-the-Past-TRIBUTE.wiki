@@ -1,37 +1,35 @@
-# Technical Document
+## INDEX
 
-## Index
+* [Introduction](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#introduction)
 
-[Introduction](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#introduction)
+* [UML](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#uml)
 
-[UML](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#uml)
+* [Code Style](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#code-style)
 
-[Code Style](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#code-style)
+* [Target Hardware](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#target-hardware)
 
-[Target Hardware](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#target-hardware)
+* [Performance Bugdgets](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#performance-bugdgets)
 
-[Performance Bugdgets](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#performance-bugdgets)
+* [Branching Policy](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#branching-policy)
 
-[Branching Policy](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#branching-policy)
+* [Version List](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#version-list)
 
-[Version List](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#version-list)
+* [Changelist](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#changelist)
 
-[Changelist](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#changelist)
-
-[Build Delivery Method](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#build-delivery-method)
+* [Build Delivery Method](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#build-delivery-method)
 
 
-## Introduction
-Welcome to Technical Document, the purpose of this document is to have a clear and well-structured code. For this, you will have to follow the style that will be shown below and so any person on the team who does not know or have doubts about how to put a variable, can access this document and resolve the doubt.
+## INTRODUCTION
+The purpose of this document is to have a  CLEAR and WELL-STRUCTURED code. For this, we will follow the style shown below and so any team member (who doesn't know/doubt about how to organize code) can access this document and resolve the doubts.
 
 ## UML
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI%20IMAGES/UML/UML_zelda.png)
-Click here ->[UML Zelda](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI%20IMAGES/UML/UML_zelda.png)
-## Code Style
-### Function
-- When create a function is necesary put on top a description the funcionalty of function.
-- The frist letter need mayuscula. Also, if the function contain 2 works the second need must be capitalized.
-- The claudators will have to be aligned.
+Click here to Zoom->[UML Zelda](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI%20IMAGES/UML/UML_zelda.png)
+## CODE STYLE
+### Functions
+- When we create a function, is necessary to put a SHORT DESCRIPTION of its functionality
+- **Capital letters** in UPPERCASE. If the function contains 2 words, the second one need must be capitalized.
+- **Claudators** will have to be ALIGNED.
 ```cpp
 Test.h
 
@@ -49,22 +47,22 @@ bool Function_Test()
 }
 ```
 ### Variables
-All variables must be in lowercase, except those with 2 words:
-- Verb + variable, the second in capital letter.
+**All variables** must be in LOWERCASE, except those with 2 words:
+- **Verb:** the second one in UPPERCASE.
 ```cpp
 bool canBlit;
 ```
-- No verb + variable, the second separated by a dash and lower case. Also, you have to go first the action of the variable i after the type.
+- **No verb:** words separated by a DASH, in LOWERCASE.
 ```cpp
 class Collider* collision_enemy;
 class Animation link_walk_east;
 ```
-### defines and enums
-- All defines and enums must be capitalized.
+### Defines and Enums
+- All defines and enums must be in UPPERCASE.
 ```cpp
 #define TEST_STYLE
 ```
-- If an enum is very long it will have to be placed in different rows.
+- If an enum is **very long** it will have to be placed in different rows.
 ```cpp
 enum Direction{1,2,3,4};
 enum Direction_v2{... 100, 101,
@@ -73,13 +71,13 @@ enum Direction_v2{... 100, 101,
 ```
 
 ### Struct of .h
-- The name of the .h will have to have the first letter of each word in capital letters.
-- Anything not used outside the class should be kept private.
-- In addition, the structure should be:
-    - Public functions.
-    - Private functions.
-    - Public variables.
-    - Private variables.
+- **First letter** of the name in UPPERCASE
+- Anything not used outside the class should be kept PRIVATE.
+- In addition, the **structure** should be:
+    - 1st) Public functions.
+    - 2nd) Private functions.
+    - 3rd) Public variables.
+    - 4th) Private variables.
 ```cpp
 class TestCodeStyle
 {
@@ -110,27 +108,20 @@ private:
 
 
 
-## Target Hardware
+## TARGET HARDWARE
 
-Our game need a Pc 32Bits and at least Windows 7.
+Our game needs a PC System of 32Bits and at least Windows 7.
 
-| Requirements        |       dd     
+| REQUIREMENTS | INFO
 | ---|---| 
 | CPU      | (not yet)  
-| Video Card | Integret
+| Video Card | Integred
 | Sound Card | yes     
 | RAM | 150 MB        
-| Free Disk Space | 200 MB        
+| Free Disk Space | 200 MB       
 
-
-CPU: 
-
-RAM: 150 MB
-Free Disk Space:
-
-## Performance Bugdgets
-
-We decided to make the game work at 60 fps. So, we have a total of ~ 17 milliseconds in each Update, so we will distribute this time for all modules:
+## PERFORMANCE BUDGETS
+We decided to make the game work at 60 FPS. So we have a total of ~17 milliseconds in each Update, so we will distribute this time for all modules:
 ```cpp
 Time in ms:
     Collision: '3ms'
@@ -148,9 +139,9 @@ We will use **Brofiler** to check the performance of all modules/classes in our 
 [Github Brofiler](https://github.com/bombomby/brofiler)
 
 
-## Branching Policy
+## BRANCHING POLICY
 
-We only use the branches for testing. All the builds that we get both Alpha and Beta will be the main. Also fixes bugs.
+We only use the branches for testing. All the builds we develop (both Alpha and Beta) will be at the main branch, implementing bug fixing too.
 
 
 ## Version List
@@ -222,11 +213,14 @@ Polish
 ```
 
 
-## Changelist
-We use Github.
+## CHANGELIST
+We use Github method to progress in our project:
+ * **1)** Modify the project.
+ * **2)** Commit changes.
+ * **3)** Sync.
 
 
-## Build Delivery Method
-The game will be compressed in a zip and it will contain an executable with the dll and a data.zip where all the info will be (maps, pictures, audios). It will also contain the README.md and a config.xml.
+## BUILD DELIVERY METHOD
+The game will be compressed in a zip and it will contain an executable of the game with all necessary .dll. A data.zip whith all the needed files (maps, pictures, audios). It will also contain the README.md (info explaining release changes, controls, additional instructions)  and a config.xml.
 
 
