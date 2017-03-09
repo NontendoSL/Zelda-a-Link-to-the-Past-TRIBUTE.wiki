@@ -4,7 +4,9 @@
 
 ###References:
 
-To develop our original idea, we have been inspired by the *Kingdowm Hearts* franchise, his wide Multiverse that combines charismatic characters of different worlds. Another great example would be *Super Smash Bros Brawl*, *Marvel x Capcom*... 
+To develop our original idea, we have been inspired by the *Kingdowm Hearts* franchise, his wide Multiverse that combines charismatic characters of different worlds. Another great example would be *Super Smash Bros Brawl*, *Marvel x Capcom*...
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Kingdom_Hearts_Characters.jpg) 
 
 ###Market Positioning
 
@@ -15,7 +17,7 @@ The essence of this idea is that we all love crossovers, and we all want to see 
 - [Look in Tech Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#target-hardware)
 
 ### Resolution
-- The original resolution is 256x224 pixels, But in our game it will be 512x448 with scale x2.
+- The original resolution is 256x224 pixels, but in our game it will be 512x448 with a scale x2.
 
 ### FPS
 - [Look in Tech Document](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#performance-bugdgets)
@@ -29,3 +31,4 @@ It's an Action-RPG game developed and published by Nintendo for the Super Ninten
 The plot focuses on the travel of Link across Hyrule to save it from Ganon.
 
 This project was led by one of the greatests game designers of these times: Shigeru Miyamoto. It's considered one of the best video games of all time, and due to this, this game was ported to the Game Boy Advance 
+
