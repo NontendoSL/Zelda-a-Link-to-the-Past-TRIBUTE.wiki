@@ -111,3 +111,9 @@ As we can see we have our name, trainer ID, money and playtime in minutes.
 
 For the combat user interface we have the follwing:
 
+(image)
+
+First we have both player on top of the screen, with their pokemons. (colored ball = pokemon alive, grey ball = dead pokemon, empty ball = no pokemon)
+On the bottom side of the screen we got the hp bar of each pokemon and their ability (circle) with it’s cooldown.
+
+(image)
