@@ -131,7 +131,9 @@ Time in ms:
 **Brofiler**
 
 We will use Brofiler to check the performance of all modules/classes in our game.
+
 [Web Brofiler](http://brofiler.com/)
+
 [Github Brofiler](https://github.com/bombomby/brofiler)
 ## Branching Policy
 
