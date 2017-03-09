@@ -75,6 +75,36 @@ How we organize and work
 
 • [Availability Schedule and Weekly Meetings](https://docs.google.com/spreadsheets/d/1kV26ky3f3SyyBtGu6qbTaMyP2s6t6HZIzQ2tdsesnrE/edit?usp=sharing)
 
+## • Version releases notes
+
+![](http://imgur.com/a/3vANS)
+
+## • Planing Gantt
+
+•  (Link to the past)
+
+
+## • Resources list
+
+### •  Roles:
+ • Lead
+ • Lead Artist
+ • Lead Programmer
+ • UI Programmer
+ • Project Manager
+ • QA Tester
+
+### • Software:
+
+ • Photoshop:
+
+ • Visual Studio:
+
+ • Tiled:
+
+ • Github:
+
+ • Microsoft Office:
 
 
 
