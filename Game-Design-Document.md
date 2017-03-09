@@ -380,7 +380,7 @@ He sells Pokemon Items in the Pokemon League store. He can also exchange rupees 
 * **Dialog**
 Oh, such rare coins you’ve got here! Let me change them for some of our national coins so you can buy from us.
 
-##Pokemons
+##Pokemon
 
 ###Blaziken
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Blaziken.png)
