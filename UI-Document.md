@@ -30,5 +30,28 @@ We will keep the original Zelda ingame interface, with some tweaks to adapt it t
 
 (foto)
 
-- We will modificate the use of the magic bar (we have not got any items that use it) and the bar will be an indicator of “charge”.
-You will be able to hold your bow to shoot an arrow in a longer distance and with a higher damage, and the same with the hook.
+- We will modificate the use of the magic bar (we have not got any items that use it) and the bar will be an indicator of “charge”. You will be able to hold your bow to shoot an arrow in a longer distance and with a higher damage, and the same with the hook.
+
+(foto)
+
+- Item indicator, it shows wich item you are holding.
+- Gems indicator, it shows the amount of gems that you have collected so far.
+- Bombs indicator, it shows the amount of bombs that you have.
+- Arrows indicator, it shows how many arrows left you have.
+- Life indicator, it shows your life in hearts, you start with 3 and with the possibility to expand to more.
+
+Till here, the interface is just HUD, once the player press start, the ingame menu will pop and it will give the player the option to interact.
+
+(foto)
+
+- Items Box, it shows all the ítems you have, and the green circled one is the one your selecting.
+- Currently equiped item
+- Pendants your character has
+- Description and sprite of the item you are selecting (not the one you have equiped)
+- Options, once clicked the menu changes to:
+
+(foto)
+
+(foto)
+
+
