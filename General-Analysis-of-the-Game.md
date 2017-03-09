@@ -1,6 +1,9 @@
 ##GENERAL OVERVIEW
 
-*The Legend of Zelda: a link to Pokémon World* follows the key guidelines and the essence of the original one: it's an Action RPG with a 3/4 top-down perspective where you have to defeat enemies and solve some easy puzzles.
+*The Legend of Zelda: a link to Pokémon World* follows the key guidelines and the essence of the original one: it's an Action RPG with a 3/4 top-down perspective where you have to defeat enemies and solve some puzzles. We combine Zelda and Pokémon worlds in only one game to incorporate a new and fresh mechanics that we will see in the Game Design Document. The most relevant one is the new dynamic and frenetic way that players will experiment the **POKÉMON COMBAT**: 
+ * NO TURNS.
+ * SKILL REWARDING.
+ * MOVE, DODGE, ATTACK.
 
 ###References:
 
