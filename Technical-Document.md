@@ -25,9 +25,8 @@
 Welcome to Technical Document, the purpose of this document is to have a clear and well-structured code. For this, you will have to follow the style that will be shown below and so any person on the team who does not know or have doubts about how to put a variable, can access this document and resolve the doubt.
 
 ## UML
-[UML Zelda](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI%20IMAGES/UML/UML_zelda.png)
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI%20IMAGES/UML/UML_zelda.png)
-
+Click here ->[UML Zelda](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI%20IMAGES/UML/UML_zelda.png)
 ## Code Style
 ### Function
 - When create a function is necesary put on top a description the funcionalty of function.
@@ -50,7 +49,7 @@ bool Function_Test()
 }
 ```
 ### Variables
-All variables must be in lower case, except those with 2 words:
+All variables must be in lowercase, except those with 2 words:
 - Verb + variable, the second in capital letter.
 ```cpp
 bool canBlit;
