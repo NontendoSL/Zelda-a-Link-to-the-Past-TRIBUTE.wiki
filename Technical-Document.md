@@ -36,6 +36,10 @@ Declaraciones
 bool canBlit;
 ```
 
+```cpp
+class Collider* collision_enemy;
+```
+
 All defines and enums (deben ser) mayus
 
 ```cpp
@@ -46,12 +50,6 @@ enum Direction_v2
 {... 100, 101,
 102, 103, 104,
 105,106, ...};
-
-
-```
-
-```cpp
-class Collider* collision_enemy;
 ```
 
 Struct of .h
