@@ -18,7 +18,7 @@
  * [Game Pilars](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#game-pilars)
  * [Gameplay](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#gameplay)
 * [THE GAME WORLD](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#the-game-world)
- * [Zelda’s World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#zelda’s-World)
+ * [Zelda World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#zelda-World)
  * [Pokemon World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#pokemon-World)
 * [CHARACTERS](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#characters)
  * [Link](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#link)
@@ -142,7 +142,7 @@ The world of pokémon will be copied and equal in art, but what is its core game
 ###Overview
 Formerly it was said that there were two princesses who had the power to travel between worlds. These were entrusted with the mission of protecting the triforce, which was in Zelda world. The triforce is an artifact that grants a wish to whoever owns it, years later one of the princesss disappeared from their world and was taken to another one. It will be Aura of the world of Pokémon. She will call our hero Link, who will go in his quest to save her. She will tell him everything and will have to go find Zelda who has been kidnapped as well. Link will have to travel between the worlds to be able to gather the two amulets of each world and to be able to open the door of Power and enter the throne where the Triforce stands, but there Ganon wil try to obtain its power and conquer all worlds.
 
-##Zelda’s World
+##Zelda World
 Hyrule is medieval world where we can see  lots of races and fantastic beasts. There’s a huge castle in the where Princess Zelda and her father are staying. The house near to the castle belongs to Link’s uncle, who lives with him.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda-world.PNG)
