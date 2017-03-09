@@ -305,12 +305,12 @@ _Keep out! Only Hyrule army allowed._
 ###Knight
 Melee warriors that defend Hyrule Castle from intruders. They attack every moving thing that comes too close to the castle. They’re so aggressive. They can be found in the castle and all its surroundings. 
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/knight.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/knightT.PNG)
 
 ###Ball & Chain Trooper
 Heavily armored soldier with a spiked ball attached to a chain. He attacks by swinging his weapon around, causing several damage. He is the dungeon defender in Hyrule Castle that supposedly contains princess Zelda. 
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/chain and ball.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/chain and ballT.PNG)
 
 ###May
 She’s the daughter of a well-known Pokemon researcher. She’s the Pokemon World Priest. She will teleport us to the Pokemon World where the real adventure will take place. She will also give us the Pokemon Amulet. She will also bring us back to Zelda world before the final battle. She will be trapped in the castle dungeon at first.
@@ -423,11 +423,11 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ###Golbat
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Golbat.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Golbat.png)
 
 * **Ability:**Wild Pokemon that will be found flying inside Victory Road. No special ability whatsoever.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GolbatT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Golbat_T.PNG)
 
 ###Crawdaunt
 
@@ -439,11 +439,11 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ###Absol
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Absol.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Absol.png)
 
 * **Ability:**Shadow Claw uses his claws to deal dark type damage.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/AbsolT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Absol_T.PNG)
 
 ###Shiftry
 
@@ -451,31 +451,31 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 * **Ability:**Recover allows its user to gain back 50% of his health. It has a high cooldown.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Shiftry.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Shiftry_T.png)
 
 ###Dusclops
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dusclops.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dusclops.png)
 
 * **Ability:**Shadow punch uses the users fist to deal ghost type damage.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/DusclopsT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dusclops_T.PNG)
 
 ###Banette
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Banette.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Banette.png)
 
 * **Ability:**Shadow Ball launches a ghost energy ball to its opponent.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/BanetteT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Banette_T.PNG)
 
 ###sableye
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sableye.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sableye.png)
 
 * **Ability:**Double Team creates a fake image of its user to serve as a taunt.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/SableyeT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sableye_T.PNG)
 
 ###Sealeo
 
@@ -483,23 +483,23 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 * **Ability:**Iron Defense allows its user to increase their defensive stats.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Red2.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sealeo_T.png)
 
 ###Walrein
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Walrein.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Walrein.png)
 
 * **Ability:**Ice Fang uses its fangs to deal ice type damage.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/WalreinT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Walrein_T.PNG)
 
 ###Glalie
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Glalie.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Glalie.png)
 
 * **Ability:**Ice Beam shots a line of ice in front of its user.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GlalieT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Glalie_T.PNG)
 
 ###Salamence
 
@@ -511,23 +511,23 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ###Flygon
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Flygon.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Flygon.png)
 
 * **Ability:**Earthquake deals massive ground damage in area.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/FlygonT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Flygon_T.PNG)
 
 ###Altaria
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Altaria.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Altaria.png)
 
 * **Ability:**Dragon Dance settles a short animation that increases its user speed and attack.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/AltariaT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Altaria_T.PNG)
 
 ###Mewtwo
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Mewtwo.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Mewtwo.png)
 
 * **Ability:**Psychic shots a mental wave at its target that deals psychic damage.
 
@@ -535,19 +535,19 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ###Groudon
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Groudon.PNG
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Groudon.png)
 
 * **Ability:**Fire Blast deals massive fire type damage to the target.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GroudonT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Groudon_T.PNG)
 
 ###Raikou
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Raikou.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Raikou.png)
 
 * **Ability:**Thunder deals massive electric type damage to the target. It’s likely to miss.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/RaikouT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Raikou_T.PNG)
 
 
 
