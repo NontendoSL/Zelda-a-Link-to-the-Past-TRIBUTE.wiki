@@ -74,9 +74,9 @@ The UI in the Zelda world will mantain all the original art and style. In the Po
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaUI.png)
 
-_In this image we can see clearly the original meta UI_![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonUI.png)
+_In this image we can see clearly the original Zelda meta UI_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonMenu.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonUI.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonMenu.png)
 
 _In this images we can see the original menus and meta UI from pokemon, like we said our art UI will be based in this ones_
 # Fonts
