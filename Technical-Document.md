@@ -22,8 +22,10 @@
 
 
 ## Introduction
+Welcome to Technical Document, el objetivo de este documento es tener un código claro y bien estructurado. Para ello se tendrá que seguir el estilo que se mostrara a continucion y asi cualquier persona del equipo que no sepa o que tenga dudas de como poner una variable, pueda acceder a este documento y se le resuelva la duda.
 
 ## UML
+Link imatge-> "UML code"
 
 ## Code Style
 ```cpp
