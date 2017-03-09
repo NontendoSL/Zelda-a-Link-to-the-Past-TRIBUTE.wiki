@@ -1,4 +1,4 @@
-# Index
+# INDEX
  * [The Legend of Zelda World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#the-legend-of-zelda-world)
   * [The Legend of Zelda Soundtrack](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#the-legend-of-zelda-soundtrack)
   * [The Legend of Zelda Fx](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#the-legend-of-zelda-fx)
@@ -6,7 +6,7 @@
   * [Pokémon Soundtrack](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#pokémon-soundtrack)
   * [Pokémon Fx](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#pokémon-fx)
 
-# The Legend of Zelda World
+# THE LEGEND OF ZELDA WORLD
 All the music and sounds of the original game are mantained and we are not adding any new ones. We have decided to mantain the soundtrack because we want to preserve the true essence of the game, and we think that the best way is to mantain the soundtrack and original Fx.
 ## The Legend of Zelda Soundtrack
 [Zelda Soundtrack:](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/tree/master/AUDIO/MUSIC/ZELDA)
@@ -27,7 +27,7 @@ ZeldaPrincessRescue
 
 ZeldaScreenSelection
 ## The Legend of Zelda Fx
-# Pokémon World
+# POKÉMON WORLD
 Like in the Zelda world, in the Pokémon world we will also mantain the original soundtrack and fx, because like in The Legend of Zelda, we want the player to feel the essence of the original game. 
 ## Pokémon Soundtrack
 [Pokémon Soundtrack:](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/tree/master/AUDIO/MUSIC/POKEMON)
