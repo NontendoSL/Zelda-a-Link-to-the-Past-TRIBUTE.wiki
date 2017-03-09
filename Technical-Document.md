@@ -103,43 +103,64 @@ Now you can see all versions:
 
 **0.1**
 ```
-- 
+Map Drawing (Zelda Area)
+Link Movement
 ```
 **0.2**
 ```
-- 
+Static Enemies with collisions (can drop items)
+DynObjects Implmented
+SceneIntro
 ```
 **0.3**
 ```
-- 
+Zelda UI & Console functional
+Gamepad Interaction
+Link Normal Attack
+DynObject Interaction implemented
 ```
 **0.4**
 ```
-- 
+Pokemon combat demonstation
 ```
 **0.5**
 ```
-- 
+Victory Road Map Drawing
+Victory Road Core mechanics & items (Bombs, Hook, Bow)
+Victory Road Pokémon implemented ( sudowoodo, golems, geodudes, golbats, wailords)
+Miniboss implemented (Ball & Chain Trooper)
+Pokémon menu
 ```
 **0.6**
 ```
-- 
+Elite Four Map Drawing
+Pokémon combat
+Basic Animations (pokémons, enemies, trainers)
+Pokémon menus UI
+Pokémon items (Potions, elixirs)
 ```
 **0.7**
 ```
-- 
+Cutscenes implemented (with Dialogues)
+All enemies AI
+Pokémon InCombat UI
+Final Boss (Ganon)
 ```
-**0.8**
+**0.8 - ALPHA**
 ```
-- 
+Pyramide of Power Map Drawing
+All enemies AI
+Starting game menu
 ```
 **0.9**
 ```
-- 
+Polish:
+Cutscenes
+Animations
 ```
-**1.0**
+**1.0 - GOLD**
 ```
-- 
+Polish
 ```
 
 
