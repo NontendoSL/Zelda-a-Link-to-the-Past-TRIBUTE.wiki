@@ -1,8 +1,8 @@
-# [General Calendar of Work](https://docs.google.com/spreadsheets/d/1fJu4poHVCXxxXKWohaRr-CCcQjMM-Z9UjeNa9koN3b0/edit?usp=sharing)
+# [GENERAL CALENDAR OF WORK](https://docs.google.com/spreadsheets/d/1fJu4poHVCXxxXKWohaRr-CCcQjMM-Z9UjeNa9koN3b0/edit?usp=sharing) 
 ***
 
 
-# Contingency List
+# CONTINGENCY LIST
 ###**Cases to consider:**          
                    
 - **Lack of time performing a milestone:** 
@@ -47,7 +47,7 @@ _What we do if that happens_ –  Analyze what was the cause of failing and devi
 
 ***
 
-# Development plan
+# DEVELOPMENT PLAN 
 ## • Work methodologies 
 
 How we organize and work
