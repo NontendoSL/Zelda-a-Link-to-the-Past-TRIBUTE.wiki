@@ -24,18 +24,18 @@ The story is divided into four diferent parts:
 ![](https://pbs.twimg.com/media/C5RTeB7XAAQLQ2x.jpg)
 
 
-Team Lead: [Jordi Oña](https://github.com/Jordior97)
+**Team Lead:** [Jordi Oña](https://github.com/Jordior97)
 
-Project Manager: [Yabel Rodríguez](https://github.com/mickadoos)
+**Project Manager:** [Yabel Rodríguez](https://github.com/mickadoos)
 
-Art: [Sergio Alvarez](https://github.com/Sergio111)
+**Art:** [Sergio Alvarez](https://github.com/Sergio111)
 
-Code: [Elliot Jimenez](https://github.com/elliotjb)
+**Code:** [Elliot Jimenez](https://github.com/elliotjb) @elliotmjb
 
-QA: [Albert Llopart](https://github.com/albertllopart)
+**QA:** [Albert Llopart](https://github.com/albertllopart)
 
-Game Design: [Sergio Saez](https://github.com/dreedcon)
+**Game Design:** [Sergio Saez](https://github.com/dreedcon)
 
-UI: [Marc Fabián](https://github.com/xDragan)
+**UI:** [Marc Fabián](https://github.com/xDragan)
 
 
