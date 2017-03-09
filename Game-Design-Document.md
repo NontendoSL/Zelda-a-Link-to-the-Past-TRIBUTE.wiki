@@ -23,7 +23,7 @@
 * [characters](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Characters)
  * [Link](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#link)
  * [NPCs](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#npcs)
- * [Pokemons](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#pokemons)
+ * [Pokemon](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#pokemon)
 
 
 
@@ -451,7 +451,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 * **Ability:**Recover allows its user to gain back 50% of his health. It has a high cooldown.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Shiftry_T.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Shiftry_T.PNG)
 
 ###Dusclops
 
@@ -483,7 +483,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 * **Ability:**Iron Defense allows its user to increase their defensive stats.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sealeo_T.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sealeo_T.PNG)
 
 ###Walrein
 
