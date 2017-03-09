@@ -47,4 +47,34 @@ _Qué hacemos si esto ocurre_ –  Analyze what was the cause of failing and dev
 
 ***
 
+# Development plan
+## • Work methodologies 
+
+How we organize and work
+
+**Agile Scrum methodology**
+- We set up Sprints for 1 week to 2 weeks. Every sprint objective is the new versión release of the project.
+- Structure of Sprint process in Trello:
+ • Sprint Planning: list of all tasks that has to be done.
+
+ • To Do: tasks assigned for each role.
+
+ • In Progress: shows who is working in each task.
+
+ • Review: in case that a task is not approved by the team it turns to “To Do” board.
+
+ • Done: tasks completed for the sprint.
+
+
+- Meeting in person every Wednesday 12:00 – 14:00 P.M.
+ - Every meeting plan:
+    - Finish the current sprint.
+    - Evaluate the last sprint: problems during sprint, deviation time of tasks, efficiency of the sprint, things to       improve and prevent for nexts sprints.
+    - Set up the next Sprint planning.
+    - Make a post mortem of themes discussed and decisions taken on the meeting.
+
+• [Availability Schedule and Weekly Meetings](https://docs.google.com/spreadsheets/d/1kV26ky3f3SyyBtGu6qbTaMyP2s6t6HZIzQ2tdsesnrE/edit?usp=sharing)
+
+
+
 
