@@ -23,7 +23,7 @@
 * [characters](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#Characters)
  * [Link](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#link)
  * [NPCs](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#npcs)
- * [Pokèmons](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#pokemons)
+ * [Pokemons](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/GDD/#pokemons)
 
 
 
@@ -351,7 +351,7 @@ _Show me what you’ve got, kid in green clothes! This battle will make the worl
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dracon.png)
 
-##Red Ganon
+###Red Ganon
 Evil appearance of Ganon in the Pokemon World. He’s a puppet controlled by him and follows his orders. He will be our last challenge in the Pokemon World. If we win we will get the Prison Ball to be able to rescue Zelda. The Pokemon Amulet will react to that, bringing us back to the Zelda World. He will be located in the last floor of the Pokemon League.
 * **Dialog**
 _I see you’ve reached my personal servant. That’s incredible but this guy has the most powerful pokemon in the world! He won’t lose to you. Soon I’ll make my dreams come true!_
@@ -359,12 +359,54 @@ _I see you’ve reached my personal servant. That’s incredible but this guy ha
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Red2.png)
 
 
-##Brendan
+###Brendan
 He’s a pokemon trainer. Son of an important Gym Leader and friend of May. He will teach us the basic mechanics of pokemon combat and will give us an item necessary to enter the Pokemon League. He will be located to the exit of the Victory Road.
 * **Dialog**
 _Woah, I’ve never seen someone like you around. You seem to not be experienced at all in battling. Let me teach you a couple of things!_
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Bruno.png)
+
+###Joy nurse
+She’s in charge of the Pokemon Center. She heals wounded Pokemon. She will be located in the Pokemon Center before the Pokemon League.
+* **Dialog**
+_Hello, and welcome to the Pokemon Center. We restore your tired Pokemon to full health. Would you like to rest your Pokemon?_
+_Okay, I’ll take your Pokemon for a few seconds._
+_Thank you for waiting. We’ve restored your Pokemon to full health. We hope to see you again!_
+
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/NurseJoy.png)
+
+###Shop Dude
+He sells Pokemon Items in the Pokemon League store. He can also exchange rupees for Pokecoins in order for us to be able to buy items from the Pokemon World.
+* **Dialog**
+Oh, such rare coins you’ve got here! Let me change them for some of our national coins so you can buy from us.
+
+##Pokemons
+
+###Blaziken
+###Swampert
+###Sceptile
+###Golem
+###Geodude
+###Golbat
+###Crawdaunt
+###Absol
+###Shiftry
+###Dusclops
+###Banette
+###sableye
+###Sealeo
+###Walrein
+###Glalie
+###Salamence
+###Flygon
+###Altaria
+###Mewtwo
+###Groudon
+###Raikou
+
+
+
+
 
 
 
