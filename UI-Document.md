@@ -80,7 +80,7 @@ Pressing START will open the menu, that is the same style and functionality as t
 
 (foto)
 
-- POKÉMON: Will open the pokémon menu, also the same as in pokemon emerald:
+- **POKÉMON**: Will open the pokémon menu, also the same as in pokemon emerald:
 
 (foto)
 
