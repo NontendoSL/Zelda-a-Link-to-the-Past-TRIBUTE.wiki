@@ -1,4 +1,4 @@
-#**The Legend of Zelda: a Link to Pokémon World**
+#**THE LEGEND OF ZELDA: A LINK TO POKÉMON WORLD**
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda_PokemonWorld.png)
 
