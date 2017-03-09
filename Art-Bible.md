@@ -1,4 +1,4 @@
-# Index
+# INDEX
  * [References](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#references)
 
  * [Style](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#style)
@@ -21,23 +21,23 @@
  * [UI](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#ui)
 
  * [Fonts](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Art-Bible#fonts)
-# References
+# REFERENCES
 Our art is based on the original art from Pokémon Emerald and The Legend of Zelda a Link to the Past. A part of Pokémon Emerald and The Legend of Zelda a Link to the Past, we have only been referenced by other game, Pokémon Mistery Dungeon Red Rescue Team. The pokemon pixel art is from Pokémon Mistery Dungeon Red Rescue Team, a game which pokémon art we think that fits very smoothly in Pokémon Emerald scenarios.![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/MisteryDungeonExample.png)
 
 _Pokémon Mistery Dungeon Red Rescue Team_
-# Style
+# STYLE
 The art style in our game will be exactly like the original one, pixel art. We will maintain the style in order to mantain the essence of the original games.![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaExample.png)
 
 _The Legend of Zelda a Link to the Past_![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/EmeraldExample.png)_Pokémon Emerald_
-# Camera
+# CAMERA
 The camera will also be maintained form the original games. It's a camera that follows the character from above. In our cinematic or narrative moments the camera will be exactly the same. In The Legend of Zelda world, the camera makes a fade when arriving to a limit, in the original Pokémon Emerald game, this didn't happen, but in our Pokémon world this will happen. It can be seen in the images of the style part the camera of both games.
-# Color
+# COLOR
 About the color in the game, we haven't changed any scenario color and art, so the main color palettes are mantained. We have changed some character's color, but we explain it in the character part. Some of the color palettes of scenarios that we are going to use are:![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/LinkHouse.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/LinkHouseColor.png)
 
 _Link's house area_![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonScenarioColor.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/VictoryRoadColor.png)
 
 _Victory Road_
-# Characters
+# CHARACTERS
 ## The Legend of Zelda World Characters
 In the Legend of Zelda world, all characters will maintain the original art from The Legend of Zelda a Link to the past. We will maintain the art, because our game and its narrative is based in the change of world and our objective is that the player feels and sees everything perfectly cohesive and familiar, so we will not change the original The Legend of Zelda art to maintain this effect. That means that the color, the size, the clothing, etc… will be maintained.
 ### Link:
@@ -89,9 +89,9 @@ Like it’s seen in the scenario, golem and geodude fit better with the recolor.
 This could be one of our spritesheets, showing the art of the normal and special attack and other animations.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GolemMoves.png)
-# World and environment
+# WORLD & ENVIRONMENT
 In our game the The Legend of Zelda world art will be the same like in every aspect to mantain the essence of the game. We don't have day and night and rain cicles, so Hyrule will be a permanent sunny place. The Pokémon world will also mantain it's art. Hoenn is also a region without day and night and rain cicles, so the weather and the ilumination in both worlds will feel similar. There are plenty of images from both worlds in all the document.
-# Objects
+# OBJECTS
 In the world of Zelda, the objects that we are going to use will have the original art of the game, like always that's made to mantain the essence of the game. We will have some new items, but it's art has to be very similar to the original item art to be very cohesive. In the pokemon world, the item art of the objects that we will have will be the original one to also mantain the essence of the game. We will have also one or two new items, and it's art has also to be like the original one to be cohesive too.
 
 ## The Legend of Zelda World Objects
@@ -124,7 +124,7 @@ Prison Ball  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-th
 Revive  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Revive.png)
 
 Trainer Card  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/TrainerCard.png)
-# Animations
+# ANIMATIONS
 The animations of the Zelda world will be the original ones, without changing anything, because we want Link and all the enemies to attack like in the original game. In the pokémon world, with our new combat style we will use animations from Pokémon Mistery Dungeon Red Rescue Team, because they fit really well in our combat style and they are very cohesive with the pokemon sprites.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/LinkAttack.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/GolemMoves.png)
@@ -140,7 +140,7 @@ _In this images we can see clearly the original Zelda meta UI and it's menu_
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonUI.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonMenu.png)
 
 _In this images we can see the original menus and meta UI from pokemon, like we said our art UI will be based in this ones_
-# Fonts
+# FONTS
 We will use the original fonts from both games, because we want to mantain the game essence, so we won't use or create any other Font. Every font will be used only in it's game.![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/ZeldaFont.png)![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/PokemonFont.jpg)
 
 _In the images we can see both fonts ingame_
