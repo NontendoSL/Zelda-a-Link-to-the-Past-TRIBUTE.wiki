@@ -38,7 +38,7 @@ Test.h
 bool Function_Test();
 ```
 ```cpp
-test.cpp
+Test.cpp
 
 #include "Test.h"
 
