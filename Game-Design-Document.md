@@ -472,7 +472,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ### Sableye
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_MAGES/Sableye.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Sableye.png)
 
 * **Ability:** Double Team creates a fake image of its user to serve as a taunt.
 
