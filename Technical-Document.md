@@ -8,7 +8,7 @@
 
 * [TARGET HARDWARE](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#target-hardware)
 
-* [PERFORMANCE BUGDGETS](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#performance-budgets)
+* [PERFORMANCE BUDGETS](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#performance-budgets)
 
 * [BRANCHING POLICY](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Technical-Document#branching-policy)
 
