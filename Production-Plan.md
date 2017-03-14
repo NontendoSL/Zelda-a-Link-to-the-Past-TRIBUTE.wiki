@@ -112,13 +112,13 @@ How we organize and work
 
 ### Software:
 
- • Photoshop: creation and edition of sprites, animations, concepts art. 
+ • **Photoshop:** creation and edition of sprites, animations, concepts art. 
 
- • Visual Studio: generates the engine of the videogame.
+ • **Visual Studio:** generates the engine of the videogame.
 
- • Tiled: creation and edition of tilemaps and sprites.
+ • **Tiled**: creation and edition of tilemaps and sprites.
 
- • Github: management and team communication for files and code.
+ • **Github**: management and team communication for files and code.
 
- • Microsoft Office: creation and edition of all documentation needed.
+ • **Microsoft Office:** creation and edition of all documentation needed.
 
