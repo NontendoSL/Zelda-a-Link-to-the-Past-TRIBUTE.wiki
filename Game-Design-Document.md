@@ -10,23 +10,23 @@
                                                                                                  Thursday,February 16,2017
 # **INDEX**
 * [GAME VISION](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#game-vision)
- * [Philosophy](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#philosophy)
- * [Common Questions](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#common-questions)
+  * [Philosophy](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#philosophy)
+  * [Common Questions](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#common-questions)
 * [FEATURE SET](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#feature-set)
- * [General Features](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#general-features)
- * [History Features](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#history-features)
- * [Game Pilars](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#game-pilars)
- * [Gameplay](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#gameplay)
+  * [General Features](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#general-features)
+  * [History Features](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#history-features)
+  * [Game Pilars](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#game-pilars)
+  * [Gameplay](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#gameplay)
 * [THE GAME WORLD](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#the-game-world)
  * [Zelda World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#zelda-world)
  * [Pokemon World](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#pokemon-world)
 * [CHARACTERS](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#characters)
- * [Link](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#link)
- * [NPCs](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#npcs)
- * [Pokemon](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#pokemon)
+  * [Link](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#link)
+  * [NPCs](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#npcs)
+  * [Pokemon](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#pokemon)
 * [Items](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#items)
- * [Zelda Items](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#zelda-items)
- * [Pokemon items](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#pokemon-items)
+  * [Zelda Items](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#zelda-items)
+  * [Pokemon items](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Game-Design-Document/#pokemon-items)
 
     
 
@@ -104,15 +104,15 @@ We will start saying that we will keep Zelda's Core Gameplay, because we do not 
 * **The maps and dungeons** will have more or less. I say more or less because they will be shortened to meet the gameplay time. Equal to those of The Legend of Zelda: a Link to the past.
 * **The final Boss will be modified,** making a new Final Boss which will give a new gameplay, but we will keep the original art of the boss there will be no change, the final boss will be the most important villain in the world of Zelda "Ganon":
 * **The boss will have three phases**, in which he will have a different gameplay, the player will have to adapt. Now we will explain each phase.
- * **First phase:** He will be a melee boss, a slow phase, but his weapon will produce shockwaves, causing him to have  much reach and to make the player not to be frustrated.
- * **Second stage:** The boss will enter in a shield that will protect him from the blows, and invoke enemies that the player will have to kill them in waves. In each wave the number of enemies will increase.
- * **Third stage:** The boss will be in "RAGE" mode and the boss will start a combat from a distance, the battle will become more frantic. The player must dodge the projectiles and go with the arrows.
- * **Defeat the boss,** the boss can be defeated in two ways by blows with the bow or the sword, or if they weaken him enough the player will have the possibility of throwing him a "Prison ball", which can capture him and lock him forever in her Ending the match.
+  * **First phase:** He will be a melee boss, a slow phase, but his weapon will produce shockwaves, causing him to have  much reach and to make the player not to be frustrated.
+  * **Second stage:** The boss will enter in a shield that will protect him from the blows, and invoke enemies that the player will have to kill them in waves. In each wave the number of enemies will increase.
+  * **Third stage:** The boss will be in "RAGE" mode and the boss will start a combat from a distance, the battle will become more frantic. The player must dodge the projectiles and go with the arrows.
+  * **Defeat the boss,** the boss can be defeated in two ways by blows with the bow or the sword, or if they weaken him enough the player will have the possibility of throwing him a "Prison ball", which can capture him and lock him forever in her Ending the match.
 * **Combat system** like The Legend of Zelda: a Link to the past. No new changes will be added.
 * **In the world of Zelda we find some items** that will serve us both in this world as in the Pokémon, in the end in the world of Zelda we find these objects.
- * **Shield and Sword:** These objects are mandatory in a Zelda, as it gives us the core gameplay, the shield being the first to not block, and the sword will only hit and will do nothing more.
- * **Bow:** We added this object, because it gives us the gameplay of the distance combat, and with the player can choose or fight melee, or distance.
- * **Rupees:** Thanks to them the player can buy objects, but not in the world of Zelda if not the world of Pokémon. Which we can exchange rupees for PokeMonedas to be able to buy objects. These objects will help in Pokémon combat.
+  * **Shield and Sword:** These objects are mandatory in a Zelda, as it gives us the core gameplay, the shield being the first to not block, and the sword will only hit and will do nothing more.
+  * **Bow:** We added this object, because it gives us the gameplay of the distance combat, and with the player can choose or fight melee, or distance.
+  * **Rupees:** Thanks to them the player can buy objects, but not in the world of Zelda if not the world of Pokémon. Which we can exchange rupees for PokeMonedas to be able to buy objects. These objects will help in Pokémon combat.
 
 ### Pokemon Gameplay:
 ### Overview
@@ -123,17 +123,17 @@ The world of pokémon will be copied and equal in art, but what is its core game
 * **The camera and the movement** of it will be the same as that of The Legend of Zelda: a Link to the past. Although Pokémon has practically the same vision of the camera, but the movement of it is different, we will use the one of the Zelda to facilitate the player not to have to adapt to a new movement of the same one.
 * **The maps and dungeons** will be the same as those of Emerald Pokémon, we will not make new routes, nor will new cities keep them. This decision is not to overload work to the section of art and programming, allowing to close this world and the previous one. Things will be changed so they can use objects from Zelda's world on them.
 * **In the world of Pokémon we find some items** that will serve us so much in this world.
- * **Bombs:** These objects are mandatory in a Zelda, as it gives us the core gameplay, the shield being the first to not block, and the sword will only hit and will do nothing more.
- * **Hook:** We have added this object, because it gives us the gameplay of the distance combat, and with the player can choose or fight melee, or distance.
- * **Heart compartment:**  It will make the gameplay for the player easier because when it gets all the compartments, it will have more life and will be able to take more to the enemies doing that it can survive more.
- * **Objects for the combat pokémon:** these objects will be bought with the pokemonedas that we will exchange them with the rupias obtained in the world of Zelda. They will heal the Pokémon outside of combat and others will be used in the midst of combat. ("Objects are explained in the Objects section").
- * **Revive.**
- * **Restore everything.**
- * **Elixir.**
- * **Prision Ball:** A Poke ball that allows to capture anything inside it, will be used in the combat against the final boss, thus facilitating the combat.
+  * **Bombs:** These objects are mandatory in a Zelda, as it gives us the core gameplay, the shield being the first to not block, and the sword will only hit and will do nothing more.
+  * **Hook:** We have added this object, because it gives us the gameplay of the distance combat, and with the player can choose or fight melee, or distance.
+  * **Heart compartment:**  It will make the gameplay for the player easier because when it gets all the compartments, it will have more life and will be able to take more to the enemies doing that it can survive more.
+  * **Objects for the combat pokémon:** these objects will be bought with the pokemonedas that we will exchange them with the rupias obtained in the world of Zelda. They will heal the Pokémon outside of combat and others will be used in the midst of combat. ("Objects are explained in the Objects section").
+  * **Revive.**
+  * **Restore everything.**
+  * **Elixir.**
+  * **Prision Ball:** A Poke ball that allows to capture anything inside it, will be used in the combat against the final boss, thus facilitating the combat.
 * **New combat system**, which has never been seen in the world of pokémon. We expand this idea. Pokémon combat has always been a combat of an RPG game, a turn-based combat based on elections. This type of combat takes into account the levels and statistics of the Pokémon. Now we are going to have a new real time combat system in which the player will be able to handle the pokémon this giving the possibility of dodging, attacking or launching the special ability of the combat and all this in real time.
- * **Special hability:** Each Pokémon will have a skill that when launched will have a time of reuse, for itself the player does not take advantage of that.
- * **Object of combat:** an object that will help in the combat to the player lowering the CD of the abilities. You can only use one per combat phase.
+  * **Special hability:** Each Pokémon will have a skill that when launched will have a time of reuse, for itself the player does not take advantage of that.
+  * **Object of combat:** an object that will help in the combat to the player lowering the CD of the abilities. You can only use one per combat phase.
 * **Wild Pokemon,** with whom Link does not know how to use the Pokémon at that moment to defeat them, will have to use his sword and his shield to make them unconscious.
 * **Not all pokemon** will be just a few that will be selected.
 * **The Boss of this world** will be Ganon in a body of a trainer Pokémon that has possessed, will be a pokémon combat which was described in the previous section. But it will be harder than normal.
@@ -166,7 +166,7 @@ Hyrule is medieval world where we can see  lots of races and fantastic beasts. T
 Objects that we can find by zones:
 * **Zone 1:Link house and surroundings.**
 * **Inside the house.**
-  * There will be a chest and will contain rupees.
+   * There will be a chest and will contain rupees.
 * **Around**
   * In the pots next to the house, if we break them there will be one heart piece for each. 
 
@@ -311,7 +311,7 @@ Melee warriors that defend Hyrule Castle from intruders. They attack every movin
 ### Ball & Chain Trooper
 Heavily armored soldier with a spiked ball attached to a chain. He attacks by swinging his weapon around, causing several damage. He is the dungeon defender in Hyrule Castle that supposedly contains princess Zelda. 
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/chain and ballT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/chain_and_ballT.PNG)
 
 ### May
 She’s the daughter of a well-known Pokemon researcher. She’s the Pokemon World Priest. She will teleport us to the Pokemon World where the real adventure will take place. She will also give us the Pokemon Amulet. She will also bring us back to Zelda world before the final battle. She will be trapped in the castle dungeon at first.
@@ -384,25 +384,25 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 ## Pokemon
 
 ### Blaziken
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Blaziken.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/blaziken.PNG)
 
-* **Ability:**Blaze Kick deals fire area damage.
+* **Ability:** Blaze Kick deals fire area damage.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/blazikenT.PNG)
 
 ### Swampert
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Swampert.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/swampert.PNG)
 
-* **Ability:**Water Gun shots water in high pressure.
+* **Ability:** Water Gun shots water in high pressure.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/swampertT.PNG)
 
 ### Sceptile
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Sceptile.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/sceptile.PNG)
 
-* **Ability:**Leaf Blade uses sharp leaves to attack.
+* **Ability:** Leaf Blade uses sharp leaves to attack.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/sceptileT.PNG)
 
@@ -410,7 +410,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Golem1.png)
 
-* **Ability:**Wild pokemon that can be found in Victory Road. He doesn’t have any special ability.
+* **Ability:** Wild pokemon that can be found in Victory Road. He doesn’t have any special ability.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/golemT.PNG)
 
@@ -418,7 +418,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Geodude1.png)
 
-* **Ability:**Wild pokemon that can be found in Victory Road. He doesn’t have any special ability.
+* **Ability:** Wild pokemon that can be found in Victory Road. He doesn’t have any special ability.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/geodudeT.PNG)
 
@@ -426,7 +426,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Golbat.png)
 
-* **Ability:**Wild Pokemon that will be found flying inside Victory Road. No special ability whatsoever.
+* **Ability:** Wild Pokemon that will be found flying inside Victory Road. No special ability whatsoever.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Golbat_T.PNG)
 
@@ -434,7 +434,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Crawdaunt.png)
 
-* **Ability:**Ability: Crabhammer uses his claws to deal massive water damage.
+* **Ability:** Ability: Crabhammer uses his claws to deal massive water damage.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/CrawdawntT.PNG)
 
@@ -442,7 +442,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Absol.png)
 
-* **Ability:**Shadow Claw uses his claws to deal dark type damage.
+* **Ability:** Shadow Claw uses his claws to deal dark type damage.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Absol_T.PNG)
 
@@ -450,7 +450,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Shiftry.png)
 
-* **Ability:**Recover allows its user to gain back 50% of his health. It has a high cooldown.
+* **Ability:** Recover allows its user to gain back 50% of his health. It has a high cooldown.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Shiftry_T.PNG)
 
@@ -458,7 +458,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Dusclops.png)
 
-* **Ability:**Shadow punch uses the users fist to deal ghost type damage.
+* **Ability:** Shadow punch uses the users fist to deal ghost type damage.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Dusclops_T.PNG)
 
@@ -466,7 +466,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Banette.png)
 
-* **Ability:**Shadow Ball launches a ghost energy ball to its opponent.
+* **Ability:** Shadow Ball launches a ghost energy ball to its opponent.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Banette_T.PNG)
 
@@ -474,7 +474,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_MAGES/Sableye.png)
 
-* **Ability:**Double Team creates a fake image of its user to serve as a taunt.
+* **Ability:** Double Team creates a fake image of its user to serve as a taunt.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Sableye_T.PNG)
 
@@ -482,7 +482,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Sealeo.png)
 
-* **Ability:**Iron Defense allows its user to increase their defensive stats.
+* **Ability:** Iron Defense allows its user to increase their defensive stats.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Sealeo_T.PNG)
 
@@ -490,7 +490,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Walrein.png)
 
-* **Ability:**Ice Fang uses its fangs to deal ice type damage.
+* **Ability:** Ice Fang uses its fangs to deal ice type damage.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Walrein_T.PNG)
 
@@ -498,7 +498,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Glalie.png)
 
-* **Ability:**Ice Beam shots a line of ice in front of its user.
+* **Ability:** Ice Beam shots a line of ice in front of its user.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Glalie_T.PNG)
 
@@ -506,7 +506,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Salamance.png)
 
-* **Ability:**Dragon Breath throws a strong dragon type beam to the target.
+* **Ability:** Dragon Breath throws a strong dragon type beam to the target.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/SalamenceT.PNG)
 
@@ -514,7 +514,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Flygon.png)
 
-* **Ability:**Earthquake deals massive ground damage in area.
+* **Ability:** Earthquake deals massive ground damage in area.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Flygon_T.PNG)
 
@@ -522,7 +522,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Altaria.png)
 
-* **Ability:**Dragon Dance settles a short animation that increases its user speed and attack.
+* **Ability:** Dragon Dance settles a short animation that increases its user speed and attack.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Altaria_T.PNG)
 
@@ -530,7 +530,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Mewtwo.png)
 
-* **Ability:**Psychic shots a mental wave at its target that deals psychic damage.
+* **Ability:** Psychic shots a mental wave at its target that deals psychic damage.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/MewtwoT.PNG)
 
@@ -538,7 +538,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Groudon.png)
 
-* **Ability:**Fire Blast deals massive fire type damage to the target.
+* **Ability:** Fire Blast deals massive fire type damage to the target.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Groudon_T.PNG)
 
@@ -546,7 +546,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Raikou.png)
 
-* **Ability:**Thunder deals massive electric type damage to the target. It’s likely to miss.
+* **Ability:** Thunder deals massive electric type damage to the target. It’s likely to miss.
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Raikou_T.PNG)
 
@@ -557,7 +557,7 @@ There will be fourteen objects, eight of which are in the world of Zelda, six of
 ## Zelda items
 List of objects that we find in the world of Zelda, where we find them and what they do.
 
-* **Bow and arrows: **We will obtain it in the first chest we find. It will come with fifteen base arrows. To get more arrows we can defeat enemies or break pots.
+* **Bow and arrows:** We will obtain it in the first chest we find. It will come with fifteen base arrows. To get more arrows we can defeat enemies or break pots.
 
 * **Bombs:** We will find them in the first chess of the Hyrule castle. It will give us 10 bombs which we will use to break some rocks. We can get more defeating enemies and also breaking pots.
 
@@ -570,9 +570,9 @@ List of objects that we find in the world of Zelda, where we find them and what 
 * **Heart Piece:** It restores Link's life.
 
 * **Rupees: Zelda World Coins**
- * Green: has a value of 1 rupee, 65% of appearance ratio
- * Blue: has a value of 5 rupees, 30% of appearance ratio
- * Red: has a value of 20 rupees, 5% of appearance ratio.
+  * Green: has a value of 1 rupee, 65% of appearance ratio
+  * Blue: has a value of 5 rupees, 30% of appearance ratio
+  * Red: has a value of 20 rupees, 5% of appearance ratio.
 
 ## Pokemon items
 List of objects that we find in the Pokémon world, where they are and what they do.
