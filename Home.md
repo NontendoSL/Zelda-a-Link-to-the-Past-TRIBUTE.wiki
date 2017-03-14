@@ -1,11 +1,11 @@
-#**THE LEGEND OF ZELDA: A LINK TO POKÉMON WORLD**
+# **THE LEGEND OF ZELDA: A LINK TO POKÉMON WORLD**
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda_PokemonWorld.png)
 
 This game is a tribute of the original game *The Legend of Zelda: a Link to the Past*. It's being developed by Nontendo SL, a group of 7 students of CITM, in Terrassa.
 
 
-##ABOUT THE GAME##
+## ABOUT THE GAME
 We have taken the essence of *Zelda: a Link to the Past* and added our personal touch: an amazing journey to the Pokémon World. Link will become the best Pokémon trainer after fighting against some of them with his sword on his hand. Ganon has rapped the princess Zelda and you will have to do this travel to rescue her. 
 
 The story is divided into FIVE DIFFERENT PARTS:
@@ -20,7 +20,7 @@ The story is divided into FIVE DIFFERENT PARTS:
 
  **5) THE FINAL FIGHT:** Link has become one of the greatest Pokémon trainers, but now he has to afford the biggest obstacle in the Pyramide of the Power, the final boss Ganon...
 
-##OUR TEAM##
+## OUR TEAM
 ![](https://pbs.twimg.com/media/C5RTeB7XAAQLQ2x.jpg)
 
 | ROLE | TEAM MEMBER 
@@ -33,7 +33,7 @@ The story is divided into FIVE DIFFERENT PARTS:
 | Game Design | [Sergio Saez](https://github.com/dreedcon) 
 | UI | [Marc Fabián](https://github.com/xDragan)
 
-##INDEX##
+## INDEX
 
 + [Home](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki)
 + [General Analysis of the game](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/General-Analysis-of-the-Game)
