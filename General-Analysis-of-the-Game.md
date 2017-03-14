@@ -9,7 +9,7 @@
 
 To develop our original idea, we have been inspired by the *Kingdowm Hearts* franchise, his wide Multiverse that combines charismatic characters of different worlds. Another great example would be *Super Smash Bros Brawl*, *Marvel x Capcom*...
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Kingdom_Hearts_Characters.jpg) 
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Kingdom_Hearts_Characters.jpg) 
 
 ### Market Positioning
 
@@ -24,7 +24,7 @@ The essence of this idea is that we all love crossovers, and we all want to see 
 The original resolution is 256x224 pixels, but in our game it will be 512x448 with a scale x2.
 
 ## The Original: A Link to the Past
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Linktothepast.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Linktothepast.png)
 
 It's an Action-RPG game developed and published by Nintendo for the Super Nintendo Entertainment System console. Launched in 21st November of 1991 in Japan, and later in America and Europe. 
 
