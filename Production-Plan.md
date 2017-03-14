@@ -1,7 +1,7 @@
 ## [GENERAL CALENDAR OF WORK](https://docs.google.com/spreadsheets/d/1fJu4poHVCXxxXKWohaRr-CCcQjMM-Z9UjeNa9koN3b0/edit?usp=sharing) 
 ***
 
-#INDEX
+# INDEX
  * [CONTINGENCY LIST](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#contingency-list)
 
  * [DEVELOPMENT PLAN](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#development-plan)
@@ -14,7 +14,7 @@
  * [RESOURCES LIST](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Production-Plan#resources-list)
 
 # CONTINGENCY LIST
-###**Cases to consider:**          
+### **Cases to consider:**          
                    
 - **Lack of time performing a milestone:** 
 
