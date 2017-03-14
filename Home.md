@@ -1,6 +1,6 @@
 # **THE LEGEND OF ZELDA: A LINK TO POKÉMON WORLD**
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda_PokemonWorld.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Zelda_PokemonWorld.png)
 
 This game is a tribute of the original game *The Legend of Zelda: a Link to the Past*. It's being developed by Nontendo SL, a group of 7 students of CITM, in Terrassa.
 
