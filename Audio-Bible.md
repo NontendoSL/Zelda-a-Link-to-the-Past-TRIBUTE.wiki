@@ -2,6 +2,7 @@
  * [THE LEGEND OF ZELDA WORLD](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#the-legend-of-zelda-world)
    * [The Legend of Zelda Soundtrack](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#the-legend-of-zelda-soundtrack)
    * [The Legend of Zelda Fx](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#the-legend-of-zelda-fx)
+
  * [POKÉMON WORLD](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#pokémon-world)
    * [Pokémon Soundtrack](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#pokémon-soundtrack)
    * [Pokémon Fx](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#pokémon-fx)
