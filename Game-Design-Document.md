@@ -470,7 +470,7 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Banette_T.PNG)
 
-### sableye
+### Sableye
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_MAGES/Sableye.png)
 
