@@ -88,7 +88,7 @@ How we organize and work
 
 ## Version releases notes
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Version_Releases.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Version_Releases.png)
 
 ## [Project Releases Schedule](https://drive.google.com/file/d/0Byz2e1uyBbg4TEk3NTNHbFBrWG8/view?usp=sharing)
 
@@ -107,7 +107,7 @@ How we organize and work
  • Project Manager: In charge of the organitzation and planing of the project.
 
  • QA Tester: Secure that the game is efficient and polished, also identifies some design failures.
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/roles.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/roles.png)
 
 
 ### Software:
