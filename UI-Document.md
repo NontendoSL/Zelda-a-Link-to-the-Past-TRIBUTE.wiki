@@ -26,7 +26,7 @@ When the player is holding a saved game in the pokemon world, it will appear the
 
 Diagram flow-chart:
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/Untitled Diagram (1).png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/Diagram.png)
 
 
 ## INGAME ZELDA UI
@@ -72,21 +72,21 @@ We will keep the UI element of pokemon that shows up every time you change your 
 
 We will keep some elements of Pokémon Emerald, with some additions and tweaks to adapt it to player necessities.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/pokemon world ui.jpg)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/pokemon_world_ui.jpg)
 
 Dialogue text remains the same as in pokemon, and while link is exploring, the unique element we will have in the ui is the pokemons link has on the left side of the screen.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/order pokemon not menu.jpg)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/order_pokemon_not_menu.jpg)
 
 Pressing SELECT will give the player the option to see pokemons health bar and reorder them without opening any menu (Usefull between battles).
 
 Pressing START will open the menu, that is the same style and functionality as the pokemon emerald one, at the right part of the screen.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/poke world menu.jpg)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/poke_world_menu.jpg)
 
 - **POKÉMON**: Will open the pokémon menu, also the same as in pokemon emerald:
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/pokemon menu.jpg)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/pokemon_menu.jpg)
 
 
 We can only have 3 pokemons in our combat system, that will be the three first ones in your pokemon inventory (order matters) that’s why the other three pokemons that will not enter into the battlefield appear with a green bar.
@@ -99,14 +99,14 @@ We show aswell the hp bar, the name of the pokemon and its gender.
 
 -	**BAG**: It opens our bag that contains all the items we have (only the pokemon ones) as shown here: 
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/bag inventory.jpg)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/bag_inventory.jpg)
 
 We show all the items on a list, with its ammount, sprite and description of the use.
 'Provisional background sprite'.
 
 -	**LINK**: (Player name) It will open your trainer card, with a few stats of your progress.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/trainer card.jpg)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/trainer_card.jpg)
 
 As we can see we have our name, trainer ID, money and playtime in minutes.
 
@@ -114,9 +114,9 @@ As we can see we have our name, trainer ID, money and playtime in minutes.
 -	**LOAD**: Moves you to Game Selector where you can choose a savegame to load.
 -	**QUIT**: Quits game.
 
-For the combat user interface we have the follwing:
+For the combat user interface we have the following:
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/ARENA UI.jpg)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/ARENA_UI.jpg)
 
 First we have both player on top of the screen, with their pokemons. (colored ball = pokemon alive, grey ball = dead pokemon, empty ball = no pokemon)
 On the bottom side of the screen we got the hp bar of each pokemon and their ability (circle) with it’s cooldown.
