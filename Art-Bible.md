@@ -118,7 +118,7 @@ Poke Ball  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-
 
 Pokémon Amulet  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/PokemonAmulet.png)
 
-Potions  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Potions.png)
+Potions  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Potions.png)
 
 Prison Ball  ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/PrisonBall.png)
 
