@@ -24,8 +24,8 @@
 The purpose of this document is to have a  CLEAR and WELL-STRUCTURED code. For this, we will follow the style shown below and so any team member (who doesn't know/doubt about how to organize code) can access this document and resolve the doubts.
 
 ## UML
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI%20IMAGES/UML/UML_zelda.png)
-Click here to Zoom->[UML Zelda](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI%20IMAGES/UML/UML_zelda.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UML/UML_zelda.png)
+Click here to Zoom->[UML Zelda](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UML/UML_zelda.png)
 ## CODE STYLE
 ### Functions
 - When we create a function, is necessary to put a SHORT DESCRIPTION of its functionality
