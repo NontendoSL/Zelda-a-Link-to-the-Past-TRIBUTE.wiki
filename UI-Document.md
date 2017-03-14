@@ -46,7 +46,7 @@ We will keep the original Zelda ingame interface, with some tweaks to adapt it t
 
 Till here, the interface is just HUD, once the player press start, the ingame menu will pop and it will give the player the option to interact.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/menu zeldanum.jpg)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/UI/menu_zeldanum.jpg)
 
 - Items Box, it shows all the ítems you have, and the green circled one is the one your selecting.
 - Currently equiped item
