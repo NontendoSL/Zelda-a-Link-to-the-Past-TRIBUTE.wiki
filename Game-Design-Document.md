@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/NONtendo.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/NONtendo.png)
                                
                                  Design Document for: The Legend of Zelda: A Link Pokemon World
 
@@ -62,7 +62,7 @@ Your main mission is to rescue Princess Zelda, and restore the balance between d
 ### What's different?
 There’s no such thing like a mixup between Zelda and Pokemon. It’ll be an amazing experience for everyone, especially for those Nintendo fans out there.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda_PokemonWorld.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Zelda_PokemonWorld.png)
                                
 
 # **FEATURE SET**
@@ -85,7 +85,7 @@ The NPCs of each world will tell us about the story
 * **REACTION:** a dynamic game where the player skills and reflexes (timing, position...) are rewarded.
 * **SIMPLE & APPROACHABLE:** simple and well implemented mechanics (move, attack, interact) to make the player feel comfortable.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Game-pillars.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Game-pillars.png)
 
 ## Gameplay
 ### Overview
@@ -146,7 +146,7 @@ Formerly it was said that there were two princesses who had the power to travel 
 ## Zelda World
 Hyrule is medieval world where we can see  lots of races and fantastic beasts. There’s a huge castle in the where Princess Zelda and her father are staying. The house near to the castle belongs to Link’s uncle, who lives with him.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda-world.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Zelda-world.PNG)
 
 ### Key Locations 
 * **The House of Link:** It is near the castle of Hyrule, it is small and it is the starting point of the player.
@@ -187,17 +187,17 @@ Objects that we can find by zones:
 
 ### Zelda Map Design
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/LinkHouse_IndoorDesign.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/LinkHouse_IndoorDesign.png)
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/LinkHouse_MapDesign.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/LinkHouse_MapDesign.png)
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/SecretCastleRoom.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/SecretCastleRoom.png)
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/CastleFirstPart.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/CastleFirstPart.png)
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/FinalCastleRoom.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/FinalCastleRoom.png)
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/FinalBoss.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/FinalBoss.png)
 
 ## Pokemon World
 The world of pokémon takes place in a not so distant future, only there are some creatures that are called Pokemon. These are all over the world and there are people who dedicate themselves to studying them and others to fight with them to become the best. Usually children at thirteen years of age leave home to explore and seek adventures. The region of our game is Hoenn. Aura will lead us into this world. She is a very active trainer and keen to explore everything, in addition to being one of the three princesses.
@@ -237,7 +237,7 @@ Objects that we can find by zones:
 * There will be no time in the game.
 
 ### Pokemon Map Design
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/VictoryRoad123.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/VictoryRoad123.png)
 
 # **CHARACTERS**
 
@@ -245,12 +245,12 @@ Objects that we can find by zones:
 
 Link is the official name of the hero. In our game every player will be able to choose whatever name they want. Link never talks because the player has to identify with him and believe that he’s the true hero.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Link.png)
 
 ### The Hero's Journey
 Link is a young hero living with his uncle. He had never had a sword and shield in his hands. One night his uncle disappears from the house saying that he has to go to the castle for some matters, but later someone will telepathically tell us a maid with us saying that he needs help, Drain there he will find his uncle badly injured Link tells what he has To do and this is immediately set in motion, once it reaches the dungeons where one of the maidens was, who are facing a gentleman who guarded her not to rescue her, beating him loose the key of the cell with the key can Releasing Aura, one of the maidens. This puts you in the loop of what Ganon plot, and teleports you to the world of Pokémon to be able to rescue Zelda. Once in the world pokémon will appear in front of the cave of the street Victoria. Cave where the strongest coaches go to the league to defeat the high command, in this cave Link that uses special objects to be able to break through. When you leave this cave you can head to the city Colosalia. You can not enter the building since we do not have a coach card. You will have to talk to Bruno, he will challenge you and if you win, you will get one with which we can enter the building. Inside the building in the magazines to the nurse The joy that no currencies to the Pokemon and to the side a dependent that is very interested in the rupees that we have, what the clouds change for the being able to buy the objects that help us in the Combats of the high command. Brothers who challenge the high that I command one by one. Once defeated to the high that command retituló to the previous one that gained the league, this is Red but is possessed by gain and to free of spell of Ganon we must win to him. When defeating it Talk to us and click on a ball of Cell a ball of Poké that allows to capture anything with it. After going to a room where Aura returns and will not say that Zelda is no longer here and that is in the pyramid of power that is in Triforce. No teleportation there and Being in the pyramid of Power we will find in the old Ric who was one of the seven wise men who protected Hyrule and that as last request Zelda gave the Sheikah amulet in order to open the door of power. This one in the entrance and in the we will be able to enter and to be able to fight against the true Ganon.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/The_travel.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/The_travel.PNG)
 
 ### Where the story begins
 He will start in his uncle’s house sleeping. From there he will start his journey.
@@ -260,7 +260,7 @@ Link is a guy who does not speak, since the player has to identify with him, the
 
 Link has green clothes, in our game Link has pink hair, has brown boots, and when he receives the shield and the sword carries them always equipped.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link_.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Link_.png)
 
 ## NPCs
 
@@ -270,7 +270,7 @@ She’s a member of the Hyrule royal family and the mortal incarnation of the Hy
 * **Dialog**
 _Link, I’m going out for a bit, but there’s no need for you to worry. I’ll be back by morning, but I don’t want you leaving the house until then…_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Zelda.jpg)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Zelda.jpg)
 
 
 ### Links's uncle
@@ -279,7 +279,7 @@ A well-known swordsman in his young years. He answers Zelda’s call for help, w
 * **Dialog**
 _Link, I’m going out for a bit, but there’s no need for you to worry. I’ll be back by morning, but I don’t want you leaving the house until then…_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Link'sUncle.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Link'sUncle.png)
 
 ### Old Richy
 Old Sage from Hyrule. Princess Zelda trusts him a lot. Because of that she gives him the Sheikah Amulet before being captured by Ganon, so Link can complete his quest. He will give the Sheikah Amulet to Link to open the Door of Power. He will be located in the Sanctuary by the Door or Power
@@ -294,7 +294,7 @@ Alternative form of Ganondorf. The King of Evil, main game antagonist. He’s go
 * **Dialog**
 _I never imagined a boy like you could give me so much trouble. But I will never give you Zelda back. I will destroy you and make my wish to conquer both Zelda and Pokemon worlds come true without delay!_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Ganon.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Ganon.png)
 
 
 ### Elite Knight
@@ -306,12 +306,12 @@ _Keep out! Only Hyrule army allowed._
 ### Knight
 Melee warriors that defend Hyrule Castle from intruders. They attack every moving thing that comes too close to the castle. They’re so aggressive. They can be found in the castle and all its surroundings. 
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/knightT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/knightT.PNG)
 
 ### Ball & Chain Trooper
 Heavily armored soldier with a spiked ball attached to a chain. He attacks by swinging his weapon around, causing several damage. He is the dungeon defender in Hyrule Castle that supposedly contains princess Zelda. 
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/chain and ballT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/chain and ballT.PNG)
 
 ### May
 She’s the daughter of a well-known Pokemon researcher. She’s the Pokemon World Priest. She will teleport us to the Pokemon World where the real adventure will take place. She will also give us the Pokemon Amulet. She will also bring us back to Zelda world before the final battle. She will be trapped in the castle dungeon at first.
@@ -319,7 +319,7 @@ She’s the daughter of a well-known Pokemon researcher. She’s the Pokemon Wor
 * **Dialog**
 _Finally, someone gets me out of my cage! I’ve been trapped for days in here. Ganon wants the Triforce to bring darkness into the worlds. Link, we need you to save us all! Take these 3 Pokeballs. They contain 3 Pokemon that will help you in the Pokemon World. Good luck_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Aura.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Aura.png)
 
 ### Sidney
 First member of the Elite Four, specialized in Dark type Pokemon. He has to test every trainer that aims to beat the Pokemon League. He’s located in the first floor of the Pokemon League.
@@ -327,7 +327,7 @@ First member of the Elite Four, specialized in Dark type Pokemon. He has to test
 * **Dialog**
 _Oh my god, what are these horrible clothes! Where did you pop out from?_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sixto.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Sixto.png)
 
 ### Phoebe
 Second member of the Elite Four, specialized in Ghost type Pokemon. She has to test every trainer that aims to beat the Pokemon League. She’s located in the second floor of the Pokemon League.
@@ -335,7 +335,7 @@ Second member of the Elite Four, specialized in Ghost type Pokemon. She has to t
 * **Dialog**
 _I was born in Alola but I moved to Hoenn a while ago. Still, I’m very synchronized with my Pokemon!_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Fatima.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Fatima.png)
 
 ### Glacia
 Third member of the Elite Four, specialized in Ice Pokemon. She has to test every trainer that aims to beat the Pokemon League. She’s located in the third floor of the Pokemon League building
@@ -343,21 +343,21 @@ Third member of the Elite Four, specialized in Ice Pokemon. She has to test ever
 * **Dialog**
 _I’m going to freeze you with my moves!_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Nivea.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Nivea.png)
 
 ### Drake
 Fourth and last member of the Elite Four. Old man with a lot of experience in battling. He has to challenge every trainer that aims to beat the Pokemon League. He’s located in the fourth plant of the Pokemon League building.
 * **Dialog**
 _Show me what you’ve got, kid in green clothes! This battle will make the world tremble!_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dracon.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Dracon.png)
 
 ### Red Ganon
 Evil appearance of Ganon in the Pokemon World. He’s a puppet controlled by him and follows his orders. He will be our last challenge in the Pokemon World. If we win we will get the Prison Ball to be able to rescue Zelda. The Pokemon Amulet will react to that, bringing us back to the Zelda World. He will be located in the last floor of the Pokemon League.
 * **Dialog**
 _I see you’ve reached my personal servant. That’s incredible but this guy has the most powerful pokemon in the world! He won’t lose to you. Soon I’ll make my dreams come true!_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Red2.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Red2.png)
 
 
 ### Brendan
@@ -365,7 +365,7 @@ He’s a pokemon trainer. Son of an important Gym Leader and friend of May. He w
 * **Dialog**
 _Woah, I’ve never seen someone like you around. You seem to not be experienced at all in battling. Let me teach you a couple of things!_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Bruno.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Bruno.png)
 
 ###Joy nurse
 She’s in charge of the Pokemon Center. She heals wounded Pokemon. She will be located in the Pokemon Center before the Pokemon League.
@@ -374,7 +374,7 @@ _Hello, and welcome to the Pokemon Center. We restore your tired Pokemon to full
 _Okay, I’ll take your Pokemon for a few seconds._
 _Thank you for waiting. We’ve restored your Pokemon to full health. We hope to see you again!_
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/NurseJoy.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/NurseJoy.png)
 
 ### Shop Dude
 He sells Pokemon Items in the Pokemon League store. He can also exchange rupees for Pokecoins in order for us to be able to buy items from the Pokemon World.
@@ -384,171 +384,171 @@ Oh, such rare coins you’ve got here! Let me change them for some of our nation
 ## Pokemon
 
 ### Blaziken
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Blaziken.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Blaziken.png)
 
 * **Ability:**Blaze Kick deals fire area damage.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/blazikenT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/blazikenT.PNG)
 
 ### Swampert
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Swampert.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Swampert.png)
 
 * **Ability:**Water Gun shots water in high pressure.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/swampertT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/swampertT.PNG)
 
 ### Sceptile
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sceptile.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Sceptile.png)
 
 * **Ability:**Leaf Blade uses sharp leaves to attack.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/sceptileT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/sceptileT.PNG)
 
 ### Golem
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Golem1.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Golem1.png)
 
 * **Ability:**Wild pokemon that can be found in Victory Road. He doesn’t have any special ability.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/golemT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/golemT.PNG)
 
 ### Geodude
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Geodude1.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Geodude1.png)
 
 * **Ability:**Wild pokemon that can be found in Victory Road. He doesn’t have any special ability.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/geodudeT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/geodudeT.PNG)
 
 ### Golbat
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Golbat.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Golbat.png)
 
 * **Ability:**Wild Pokemon that will be found flying inside Victory Road. No special ability whatsoever.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Golbat_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Golbat_T.PNG)
 
 ### Crawdaunt
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Crawdaunt.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Crawdaunt.png)
 
 * **Ability:**Ability: Crabhammer uses his claws to deal massive water damage.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/CrawdawntT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/CrawdawntT.PNG)
 
 ### Absol
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Absol.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Absol.png)
 
 * **Ability:**Shadow Claw uses his claws to deal dark type damage.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Absol_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Absol_T.PNG)
 
 ### Shiftry
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Shiftry.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Shiftry.png)
 
 * **Ability:**Recover allows its user to gain back 50% of his health. It has a high cooldown.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Shiftry_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Shiftry_T.PNG)
 
 ### Dusclops
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dusclops.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Dusclops.png)
 
 * **Ability:**Shadow punch uses the users fist to deal ghost type damage.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Dusclops_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Dusclops_T.PNG)
 
 ### Banette
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Banette.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Banette.png)
 
 * **Ability:**Shadow Ball launches a ghost energy ball to its opponent.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Banette_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Banette_T.PNG)
 
 ### sableye
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sableye.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_MAGES/Sableye.png)
 
 * **Ability:**Double Team creates a fake image of its user to serve as a taunt.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sableye_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Sableye_T.PNG)
 
 ### Sealeo
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sealeo.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Sealeo.png)
 
 * **Ability:**Iron Defense allows its user to increase their defensive stats.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Sealeo_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Sealeo_T.PNG)
 
 ### Walrein
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Walrein.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Walrein.png)
 
 * **Ability:**Ice Fang uses its fangs to deal ice type damage.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Walrein_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Walrein_T.PNG)
 
 ### Glalie
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Glalie.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Glalie.png)
 
 * **Ability:**Ice Beam shots a line of ice in front of its user.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Glalie_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Glalie_T.PNG)
 
 ### Salamence
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Salamance.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Salamance.png)
 
 * **Ability:**Dragon Breath throws a strong dragon type beam to the target.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/SalamenceT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/SalamenceT.PNG)
 
 ### Flygon
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Flygon.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Flygon.png)
 
 * **Ability:**Earthquake deals massive ground damage in area.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Flygon_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Flygon_T.PNG)
 
 ### Altaria
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Altaria.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Altaria.png)
 
 * **Ability:**Dragon Dance settles a short animation that increases its user speed and attack.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Altaria_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Altaria_T.PNG)
 
 ### Mewtwo
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Mewtwo.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Mewtwo.png)
 
 * **Ability:**Psychic shots a mental wave at its target that deals psychic damage.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/MewtwoT.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/MewtwoT.PNG)
 
 ### Groudon
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Groudon.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Groudon.png)
 
 * **Ability:**Fire Blast deals massive fire type damage to the target.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Groudon_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Groudon_T.PNG)
 
 ### Raikou
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Raikou.png)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Raikou.png)
 
 * **Ability:**Thunder deals massive electric type damage to the target. It’s likely to miss.
 
-![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI IMAGES/Raikou_T.PNG)
+![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Raikou_T.PNG)
 
 # **Items**
 ## Overview
