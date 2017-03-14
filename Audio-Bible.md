@@ -1,10 +1,10 @@
 # INDEX
  * [THE LEGEND OF ZELDA WORLD](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#the-legend-of-zelda-world)
-  * [The Legend of Zelda Soundtrack](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#the-legend-of-zelda-soundtrack)
-  * [The Legend of Zelda Fx](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#the-legend-of-zelda-fx)
+   * [The Legend of Zelda Soundtrack](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#the-legend-of-zelda-soundtrack)
+   * [The Legend of Zelda Fx](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#the-legend-of-zelda-fx)
  * [POKÉMON WORLD](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#pokémon-world)
-  * [Pokémon Soundtrack](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#pokémon-soundtrack)
-  * [Pokémon Fx](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#pokémon-fx)
+   * [Pokémon Soundtrack](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#pokémon-soundtrack)
+   * [Pokémon Fx](https://github.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/wiki/Audio-Bible#pokémon-fx)
 
 # THE LEGEND OF ZELDA WORLD
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/ZeldaMusic.jpg)
