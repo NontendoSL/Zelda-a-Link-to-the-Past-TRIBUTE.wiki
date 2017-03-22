@@ -367,7 +367,7 @@ _Woah, I’ve never seen someone like you around. You seem to not be experienced
 
 ![](https://raw.githubusercontent.com/NontendoSL/Zelda-a-Link-to-the-Past-TRIBUTE/master/WIKI_IMAGES/Bruno.png)
 
-###Joy nurse
+### Joy nurse
 She’s in charge of the Pokemon Center. She heals wounded Pokemon. She will be located in the Pokemon Center before the Pokemon League.
 * **Dialog**
 _Hello, and welcome to the Pokemon Center. We restore your tired Pokemon to full health. Would you like to rest your Pokemon?_
