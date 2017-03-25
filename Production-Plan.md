@@ -130,7 +130,7 @@ _15/03/2017 Notes:_
 - We moved Gamepad Interaction to v0.2.
 - Vertical Slice design decided and defined.
 - Discussed and redefined our Core Gameplay for Vertical delivery.
-- All objectives for v0.1 achieved, also we anticipated some v0.2 objectives to moving on.
+- All objectives for v0.1 achieved, also we anticipated some v0.2 objectives to move on.
 - Great team efficiency we had not big problems or obstacles.
 
 
