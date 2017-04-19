@@ -136,5 +136,27 @@ _15/03/2017 Notes:_
 
 _22/03/2017 Notes:_
 
+- 
+
+
+_29/03/2017 Notes:_
+
+- We consider and evaluate the situation to focus on the most important things for the delivery.
+- Had good performance until now.
+- All objectives of the sprint completed.
+
+
+_05/04/2017 Notes:_
+
+- The bug hunting/fixing has been moved this week for lack of time.
+- Decide to polish the version until Thursday 6th before delivery.
+- Prepare presentation and test it while playing the release version.
+- We had some issues trying to finish the objectives.
+- Lack of time for polish and make the game more fun.
+
+
+_12/04/2017 Notes:_
+
+_19/04/2017 Notes:_
 
 
